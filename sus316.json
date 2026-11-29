@@ -7,7 +7,7 @@
   "s304": "304 (1.4301)",
   "s316": "316 (1.4401)"
  },
- "updatedAt": "10/29 14:38",
+ "updatedAt": "11/30 06:27",
  "rows": [
   {
    "m": "2021-11",
@@ -242,6 +242,13 @@
    "s304": 2.135,
    "s316": 4.018,
    "src": "https://www.acerinox.com/export/sites/acerinox/es/soluciones/.galleries/Documentacion-Productos-Largo-Extra-de-aleacion-espanol/Alloy-Surcharge-Flat-Product-November-2026.pdf"
+  },
+  {
+   "m": "2026-12",
+   "s316l": 4.108,
+   "s304": 2.159,
+   "s316": 4.108,
+   "src": "https://www.acerinox.com/export/sites/acerinox/.content/galerias/galeria-descargas/galeria-extras-aleacion/Alloy-Surcharge-Flat-Product-December-2026.pdf"
   }
  ],
  "tried": {
@@ -272,7 +279,6 @@
   "2025-02": "none",
   "2025-03": "none",
   "2025-04": "none",
-  "2025-05": "none",
-  "2026-12": "2026-11-29"
+  "2025-05": "none"
  }
 }
