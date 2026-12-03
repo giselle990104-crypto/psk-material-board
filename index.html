@@ -1883,7 +1883,7 @@ function enterStandalone(){
   $('updNote') && ($('updNote').textContent='');
 }
 async function initAuth(){
-  if(STANDALONE){ return sbInit(); }
+  if(STANDALONE){ return enterStandalone(); }   /* 로그인 없이 바로 열기 (Supabase 로그인은 사용 안 함) */
   showGate(); setGateMode('login'); $('gGo').disabled=true; $('gGo').textContent='불러오는 중…';
   try{ authDb=await window.claude?.use?.('db'); }catch(e){}
   try{ authUser=await window.claude?.use?.('user'); }catch(e){}
