@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:44+09:00",
+  "updatedAt": "2026-12-04T06:53+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
@@ -43,9 +43,30 @@
     {
       "date": "2026-12-03",
       "category": "환율",
+      "title": "Warren Currency to South Korean Won Price Today | Live WARREN to KRW Converter & Exchange Rate - CryptoRank",
+      "source": "CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWnd0LXdkb2hON3E4YUVBWmQ2dGhxanN0Q0MzVEplT0pvZURncWVDSkl2d0pjMWQ1Z1lvOER1STUyN2Rlb2xzOGltNDYybWVtTm1yMjgzYnI3bkU?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "환율",
+      "title": "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption - Chicago Tribune",
+      "source": "Chicago Tribune",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1BqUXBMQzctbkNDeVVwNEk1UzByMUR2ZTFiQTA1MnZIMTZxajhvb3ZFelE5Uk5fbmhuOHdiTzAzbmNHX0NmeGd2djRFTEwtMTI4WkRaczU1V2pqaERrckkxdzFiaV9jUGt0MzJoWXNnSVdEOFdFZlR3RGI2aWlpaTZ4WDNac194MlR4bnVyRVM?oc=5"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "환율",
       "title": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - The Herald Journal",
       "source": "The Herald Journal",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVjBWLS05Z2N2ZDctTTRWaHI2aEp0RmRYTnpJMUZRQ1NCZ3hTX1FRM1M4ZVFlbFdDRk16M3lrNzJEczdBaVV5dVpHRlBVLU1IY3U4ekkzdTRRVGxXeU5WSXQ0Y0ZXeEFVNTdpaEZyV1BKVWZTOVdEcndhc3VDbzhfaHhSQzZjc0pmVWd0aTB6bmpGWWpXczg1NmxzcUNUQkFON0ZPd01lRWtyUkpkaExQdC04dEdtWEVzaFpWTC0wMVBnc0FmRGxZamtmSW1LeXVBTDkwNWxmZzNjdks2ZC01ZmppZXktckpXdWlrVVA0b3ozazExY3hvZl82WjY5dm1pUFY5R1FzWmRMRTZGTnZua1dn?oc=5"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "구리",
+      "title": "Indian Brass Billet Offers to China Rise Alongside LME Copper Recovery - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTEk5bVlGSnMtc3RwdWVLenA0dlV6U29scHMxQjZFNjJBY3E2Z28wU1hHYzFndzQ5MHJmVWo5QW1OVEpCSWJuSWVOOW8wY2Y1N09VZUJrMTJnNGZYcnJ6T0ZiNjNPUUx4aDB4aVVsNi1qazltOUF6dktkYWdtM0NTSHRObE1FN295aTBWWUxyTENYSTNQN05penl0eDJXQ2dBNWxOOFZPM1locXZnVElZN1B6NVg0Tk9mSDVod1BjeUZzN2VtSzZQUFRieW9pWDJUOVhnemxqRGFER1EwcHc?oc=5"
     },
     {
       "date": "2026-12-02",
@@ -81,6 +102,13 @@
       "title": "SMU price ranges rise again on tight supply, solid demand - Shanghai Metals Market",
       "source": "Shanghai Metals Market",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb2NGVzhiSFNhRVBDWmVIYVIxWWhBSGRNdkV4T0xMVHoyU3FUeElkd1NlODVWaHVVOUtvTGxzdG1ZUUF4N0NvLUxpcl84M2RWb0YwZ0YzMVR6ck5hU0NnT1J3S1hPM2xJWnE3LWhfSktfSVpJVTBoZEk2MHRjLTlUOHBnbzRSdk4yZ3BQXzZubmltSWQwUDFXTkNhZ3JfRndfcHFTMHFZNTBOSjFSN3NBQUhfaW5JLUd0TzF6aWw5X2h5WHo4NENaeUNSRQ?oc=5"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "플라스틱",
+      "title": "Microcellular Plastics Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGdOQUhzUUtWb25IT0NGUG51RTVaRmRfYjVtQmExY21QdXQySE9SZUltZldONnNDZDVweXhTaWQ5N0lFSVhiX3RMM2N4c1dlR1lNRW1ZNnlLUWYzRkNKeU9pU0VuelRfcW1aRU1oVUpNSUREMC1yOFhhT3pVZ0J3MkdjRUtMSzZfSWVELUx5SW9oelBLY1JfV1dXcHhiV3lkMEw2aHRVOERxOWJxcW14WFZFUlV5dw?oc=5"
     },
     {
       "date": "2026-12-02",
@@ -141,6 +169,20 @@
     {
       "date": "2026-12-01",
       "category": "환율",
+      "title": "EUR/USD - CME Group",
+      "source": "CME Group",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TOHhsc003RkJFbkd3V1RWbUhmY1BacUR5anNONTZiR29xbmZ2Umx0RDVWNEdwRWZmY2EyNUloclZXYVZLWWVTTGNNYjRwNFB1NHJ1Zk5kbWExZGs?oc=5"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "반도체",
+      "title": "Fly with Maersk Air: Where Air Freight Fits in Semiconductor Supply Chains - Maersk",
+      "source": "Maersk",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW01aFItRVBETnRRRTllZU14cnZoWjQxNzZtMnBiVEE5eGRISDJMazJNMnAyeG9YazdPSmduYl8zZ3hPRGRWaWFxYlE2N0xaS3JUWEM0UElpanVCZ0V3VmFuN3FqX3gzNTEtTGhlRUJDX0MxOFYzTmF0SkNUVHBYNGhCekJLNm1iYW40d3I0VzY5REFhaGg0?oc=5"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "환율",
       "title": "South Korea Exports Hit $121.6B as Chips Drive 52% of Sales - EBC Financial Group",
       "source": "EBC Financial Group",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1Z0MnZMRXl0OXpWejVsQm5TQTJvYXpNS3NHOTJiOGV2bkJ2U1BGOXd6b29oZ255OUljTmFrMXRtc1BmcEUzQjE5cWdKNmJLZ2s5amZObUdNdWNlTTJkSW8yN0lsSmE4R2xvUHZ6ajRjYlpCdHFkaERCWHJrcElpUA?oc=5"
@@ -158,13 +200,6 @@
       "title": "Hoa Phat signs MoU to supply HRC to POSCO Vietnam - SteelOrbis",
       "source": "SteelOrbis",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzloODZyUHB1NFJ6NFJqUll1MFloVXRhbmJBam9sQXNrWjE1T0V4T0g5c2ItX0RHaFBZTU9MUUFMaEdENzdqX25ra2Q0Z3pzYXdhUmZkT3o5ejhHSEhmV1BhUGIxR1JXSVlSVUhHbFVWLVNKUmdLeXpQbl9tMHJ4RDIyYTYwOWlEc0RwUmFhcTNuLWd1Q1JDaXN4Si10OUxodF82MnJFNHV0TnFmNC01Mw?oc=5"
-    },
-    {
-      "date": "2026-12-01",
-      "category": "반도체",
-      "title": "Fly with Maersk Air: Where Air Freight Fits in Semiconductor Supply Chains - Maersk",
-      "source": "Maersk",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW01aFItRVBETnRRRTllZU14cnZoWjQxNzZtMnBiVEE5eGRISDJMazJNMnAyeG9YazdPSmduYl8zZ3hPRGRWaWFxYlE2N0xaS3JUWEM0UElpanVCZ0V3VmFuN3FqX3gzNTEtTGhlRUJDX0MxOFYzTmF0SkNUVHBYNGhCekJLNm1iYW40d3I0VzY5REFhaGg0?oc=5"
     },
     {
       "date": "2026-12-01",
@@ -211,13 +246,6 @@
     {
       "date": "2026-11-30",
       "category": "환율",
-      "title": "US dollar to South Korean won rate prediction: Downside risk as weak momentum persists - Traders Union",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcnJyRHZlTEQ2elRpME5GbmNNVG1yWFBIU3BLSXRPZ1hHTGc1OTZsQTM5a1gtQXRVdmtrRlFuX2tyY0hLZ0dhN1Y0Q1F2QnNVSUtPUDI1SFJDYkdncUh2WFdtcG4zR01fcVp2eDJmVlBKemlrUi1XUmhScFhaNmZMUXZ6aWI5b1k?oc=5"
-    },
-    {
-      "date": "2026-11-30",
-      "category": "환율",
       "title": "South Korean Won Price (KRW/USD) Today | Live Price, Market Cap & Chart - Binance",
       "source": "Binance",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yVVRXWDh4bFZOUDdOcTZnMmtaMUxqX2hxYkVYUmZQRWU2WDJLdFlGOVRfZ0NFVWdlUm1fMWF3akxPUXhFQUhPMEI0bk41N0t1VjNUOU1sMVlDdXMzMFE?oc=5"
@@ -228,6 +256,13 @@
       "title": "Philippines Targets Higher-Value Roles in Semiconductor Supply Chain - EE Times Asia",
       "source": "EE Times Asia",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1NEd2YxWTJ2ODd1eGk4bExJSF9XOW1SWW96VklGLWtkSmt2TnFENjE5cEVEV0F3c2NWc3RjUzhHM3VROUJzQXg4VUtpeFlNcEpZSmxzMi1Pczc2VlcwTVpZbnBvcTh1QnZkVDc1OXlLbmh6eWJuam8xLUVCU3dESEUxUW1JNkkyZXVfLVpTSW9NdFVYeVRvcg?oc=5"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "환율",
+      "title": "US dollar to South Korean won rate prediction: Downside risk as weak momentum persists - Traders Union",
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcnJyRHZlTEQ2elRpME5GbmNNVG1yWFBIU3BLSXRPZ1hHTGc1OTZsQTM5a1gtQXRVdmtrRlFuX2tyY0hLZ0dhN1Y0Q1F2QnNVSUtPUDI1SFJDYkdncUh2WFdtcG4zR01fcVp2eDJmVlBKemlrUi1XUmhScFhaNmZMUXZ6aWI5b1k?oc=5"
     },
     {
       "date": "2026-11-30",
@@ -288,16 +323,16 @@
     {
       "date": "2026-11-28",
       "category": "반도체",
-      "title": "India needs over a million skilled semiconductor workers globally by 2030, says Lam Research’s Raghavan - electronics.economictimes.indiatimes.com",
-      "source": "electronics.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYW9KX2NPSl9Jejg5QnlkaWZaQVF2eEhrWFpPbnIyLVVwQXBIM3c1eU5IT1VXQTI0X1J0NmxaM3N6R0lCYjdaWk5aMWxqaDN4WnFkYTNCc2Y4YTEzZktQYnBXaEhKRFQzel9JZ1RiUDEtZ00yVl9VRFR5UzZZM2QyVzlrS0lvUDc0TUFmY2NvUXVzbUwtaFRDMGpwRnRLN2ppdXc5d3dOa19nVVVrTE12MWlHcERhSXhoWFA5SDAtVl9nZUVxN0RtWFhBU3dQTnFSeUt3bnVPMjh3eE1WYjJIalpmOXlrdkNPcjdCNHZKWDlRSHA4SG5ibE5lZHl1cDQ4WUNyRTd1YU9OVU9S0gGSAkFVX3lxTE4zTUFpY0xELTEtWGYtS0hobHpGSzZpZUoxVWRmdXM0X2k2RURfdjZYYXVIRFRRQTlfdmZMS0xJR0U4cDFsSFo1OF8tQlNfdDFHNlBDZ1ZBSFBheTJNcVZxbEFmZ1NDMmdVcTc5aFF4dGNBZmhiVnVmTXFib2hjLWtyanlXOE5HY29yb2RsSkJnMEtpYUFIWmt4ZF9qdVZXODZRcEFtRXFNVVo5WHc3WWVHZ2M5akVnLVVKUnZkOVduY2ZmN1NhT2dJUElORmEzeVAyaF9PbnRRRFRYREhWdW1iNkhwR1FWSnJhOWwyVVRCNzZnMFVwaUo0MEVLZ1E5NUM2eXlsX0hWa0NsWS00REw4cWc?oc=5"
+      "title": "NIST Submits Streamlined Supply Chain Information Collection Request to OMB - CASRAI",
+      "source": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNS1lZzBlQlNpZDR2LXIxRnBfTkR4MzBaTVFQR1ZoX0JBTURYdGZleWtWRFlfemJCTjJJaWdIcnU2NkxpQ0g3b2Zrd0hDQVRQOWJUM0dBcVliTW03YlptWXBheml3UnZlaXFaM2JoNGFBMWo5WVdYS29KbTVKMk9WRW5GYllYck0xX1RSdVF3RG1ZMk5BN0E?oc=5"
     },
     {
       "date": "2026-11-28",
       "category": "반도체",
-      "title": "NIST Submits Streamlined Supply Chain Information Collection Request to OMB - CASRAI",
-      "source": "CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNS1lZzBlQlNpZDR2LXIxRnBfTkR4MzBaTVFQR1ZoX0JBTURYdGZleWtWRFlfemJCTjJJaWdIcnU2NkxpQ0g3b2Zrd0hDQVRQOWJUM0dBcVliTW03YlptWXBheml3UnZlaXFaM2JoNGFBMWo5WVdYS29KbTVKMk9WRW5GYllYck0xX1RSdVF3RG1ZMk5BN0E?oc=5"
+      "title": "India needs over a million skilled semiconductor workers globally by 2030, says Lam Research’s Raghavan - electronics.economictimes.indiatimes.com",
+      "source": "electronics.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYW9KX2NPSl9Jejg5QnlkaWZaQVF2eEhrWFpPbnIyLVVwQXBIM3c1eU5IT1VXQTI0X1J0NmxaM3N6R0lCYjdaWk5aMWxqaDN4WnFkYTNCc2Y4YTEzZktQYnBXaEhKRFQzel9JZ1RiUDEtZ00yVl9VRFR5UzZZM2QyVzlrS0lvUDc0TUFmY2NvUXVzbUwtaFRDMGpwRnRLN2ppdXc5d3dOa19nVVVrTE12MWlHcERhSXhoWFA5SDAtVl9nZUVxN0RtWFhBU3dQTnFSeUt3bnVPMjh3eE1WYjJIalpmOXlrdkNPcjdCNHZKWDlRSHA4SG5ibE5lZHl1cDQ4WUNyRTd1YU9OVU9S0gGSAkFVX3lxTE4zTUFpY0xELTEtWGYtS0hobHpGSzZpZUoxVWRmdXM0X2k2RURfdjZYYXVIRFRRQTlfdmZMS0xJR0U4cDFsSFo1OF8tQlNfdDFHNlBDZ1ZBSFBheTJNcVZxbEFmZ1NDMmdVcTc5aFF4dGNBZmhiVnVmTXFib2hjLWtyanlXOE5HY29yb2RsSkJnMEtpYUFIWmt4ZF9qdVZXODZRcEFtRXFNVVo5WHc3WWVHZ2M5akVnLVVKUnZkOVduY2ZmN1NhT2dJUElORmEzeVAyaF9PbnRRRFRYREhWdW1iNkhwR1FWSnJhOWwyVVRCNzZnMFVwaUo0MEVLZ1E5NUM2eXlsX0hWa0NsWS00REw4cWc?oc=5"
     },
     {
       "date": "2026-11-28",
@@ -329,13 +364,6 @@
     },
     {
       "date": "2026-11-28",
-      "category": "환율",
-      "title": "EUR/USD - CME Group",
-      "source": "CME Group",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TOHhsc003RkJFbkd3V1RWbUhmY1BacUR5anNONTZiR29xbmZ2Umx0RDVWNEdwRWZmY2EyNUloclZXYVZLWWVTTGNNYjRwNFB1NHJ1Zk5kbWExZGs?oc=5"
-    },
-    {
-      "date": "2026-11-28",
       "category": "반도체",
       "title": "India must move beyond chip design to build manufacturing capabilities: Applied Materials India chief - electronics.economictimes.indiatimes.com",
       "source": "electronics.economictimes.indiatimes.com",
@@ -350,13 +378,6 @@
     },
     {
       "date": "2026-11-27",
-      "category": "구리",
-      "title": "LME Copper Rebounds 1.91% From 11-Month Low as All Six Base Metals Close Higher - BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91d0kzMGdlNHloZjlEd2JtMEtRb3ZTcGpuOG1ZWlZNV0ozWGQwLVN1MlVFcGpWcTFuaG56Z1JWQTlfcEUxZU50d291MUxObUNJdXFucGVvVjBySzFzeDItSXRaRGlQTjZuT1E5cmhTbXhhZS1VUFE?oc=5"
-    },
-    {
-      "date": "2026-11-27",
       "category": "니켈",
       "title": "Nickel rallies sharply, Indonesia wants 70 per cent for the state - Steel and Stainless Steel News",
       "source": "Steel and Stainless Steel News",
@@ -364,17 +385,31 @@
     },
     {
       "date": "2026-11-27",
-      "category": "플라스틱",
-      "title": "Global Plastic Resin Prices: Supply, Demand and Market Trends - Grand View Research",
-      "source": "Grand View Research",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUm5QbWQtNlhPQWZqcl9SOUJ6WWxGVkhwdHg1RGd6MGIwYlphMERCNi1IR2QzY3A1X1JldkNzZl9MY0ViMFR4b0lFc0F0VlRNQ3o1UEZzMmpEWEdLLXc3RnFGN2hpY0hOdWlHOG1TTk5ndDVwVndmYUNhQ1R6WHRBSWdweW5uUUJ4MEhFaWlJT05CSUNSU3c4LUtBb19SR1l6UXc?oc=5"
-    },
-    {
-      "date": "2026-11-27",
       "category": "환율",
       "title": "US dollar to South Korean won rate holds near lows amid weak momentum - Traders Union",
       "source": "Traders Union",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0prTWRKNmFDQ1VabW4zTWdMYkQ2MXdlVzZJRFR5QTAyalBzSVdndVdydENvX0k2MUpHOThiZDNrZHI5ekstNHhLNUVnSDVObDJaajhlLXpUUnRBTXRHdzk3Qk5NTzVnZ2RXTDBwbm5xMlRLN29sLUtRSExLS2hmZzl4U3I?oc=5"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "반도체",
+      "title": "Sumitomo Electric to Exhibit Proprietary High-Performance Materials for Semiconductor Manufacturing—Crosslinked fluorine resin FEX™, POREFLON™, and Slidea™—at SEMICON Japan 2026 - Sumitomo Electric",
+      "source": "Sumitomo Electric",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81aElOQkFSZUUtdkpBdS0yRFFpWlNrOFViXzA5OE5IeE9EOFgyMnZHVFlucE0wZmJVLXFBWWFJbUI3TlAteXNod0FwUXl5NGNENjFaMFhXNE9IX1lOTFE?oc=5"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "구리",
+      "title": "LME Copper Rebounds 1.91% From 11-Month Low as All Six Base Metals Close Higher - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91d0kzMGdlNHloZjlEd2JtMEtRb3ZTcGpuOG1ZWlZNV0ozWGQwLVN1MlVFcGpWcTFuaG56Z1JWQTlfcEUxZU50d291MUxObUNJdXFucGVvVjBySzFzeDItSXRaRGlQTjZuT1E5cmhTbXhhZS1VUFE?oc=5"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "플라스틱",
+      "title": "Global Plastic Resin Prices: Supply, Demand and Market Trends - Grand View Research",
+      "source": "Grand View Research",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUm5QbWQtNlhPQWZqcl9SOUJ6WWxGVkhwdHg1RGd6MGIwYlphMERCNi1IR2QzY3A1X1JldkNzZl9MY0ViMFR4b0lFc0F0VlRNQ3o1UEZzMmpEWEdLLXc3RnFGN2hpY0hOdWlHOG1TTk5ndDVwVndmYUNhQ1R6WHRBSWdweW5uUUJ4MEhFaWlJT05CSUNSU3c4LUtBb19SR1l6UXc?oc=5"
     },
     {
       "date": "2026-11-27",
@@ -389,13 +424,6 @@
       "title": "Expansion and Localization in the Semiconductor Supply Chain Create New Opportunities for High-End Quartz Furnace Tubes - The Daily Tribune News",
       "source": "The Daily Tribune News",
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOT3N0RlVNT2FwUGIteWZmVmg2U3cyWUNYTkE0bTdVX2FVU2cya1pKVHBEblB6UENSZ2NCcFQxSHJzblhxR0VHNlNNemtVSGJSNHZFeXdsdWVoazlXQ3hDamdUWVBOdWhNRXBJWmNrV1E0aHdTWFhnekhjNlVLUVB2LXNyRmJldG9fNWpaVFhJMXN0aEdRWHBqNkR0cnJPaUowbURGR1k0ZUl5OWEyRmU2RHZlVmFCWm5ZQ2ZHei1pN1VweXAtS09QWFZlS215ekM2a0FJR2ZYRXpOSGJEa3RTSU9ZVFVtUm5Cd3ZCOTc4aU1iUXVDZ2Z2R2cxSnNLMS0zSEs0a1BKMTh2bGF6NzhFSHB3Z0pBbXVlY2lvMGZjZzlrR3JUS1FpMFlTRC1KaFdnSTVqQWJrcThBVTdO?oc=5"
-    },
-    {
-      "date": "2026-11-27",
-      "category": "반도체",
-      "title": "Sumitomo Electric to Exhibit Proprietary High-Performance Materials for Semiconductor Manufacturing—Crosslinked fluorine resin FEX™, POREFLON™, and Slidea™—at SEMICON Japan 2026 - Sumitomo Electric",
-      "source": "Sumitomo Electric",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81aElOQkFSZUUtdkpBdS0yRFFpWlNrOFViXzA5OE5IeE9EOFgyMnZHVFlucE0wZmJVLXFBWWFJbUI3TlAteXNod0FwUXl5NGNENjFaMFhXNE9IX1lOTFE?oc=5"
     },
     {
       "date": "2026-11-27",
@@ -3449,7 +3477,7 @@
       "headlines": [
         "Copper price extends rebound, but investors remain wary - Mining.com",
         "Copper rebound faces ceiling as supply growth threatens to cap gains, ANZ says - Investing.com",
-        "Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight - WSJ"
+        "Indian Brass Billet Offers to China Rise Alongside LME Copper Recovery - Shanghai Metals Market"
       ]
     },
     {
@@ -3479,17 +3507,17 @@
     {
       "category": "플라스틱",
       "headlines": [
+        "Microcellular Plastics Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
         "Polypropylene Compounds Market Size & Share Industry Report 2026-2035 - GlobeNewswire",
-        "Global Plastic Resin Prices: Supply, Demand and Market Trends - Grand View Research",
-        "How Crude Oil Shocks Hit China’s Plastics Market Prices - Grand View Research"
+        "Global Plastic Resin Prices: Supply, Demand and Market Trends - Grand View Research"
       ]
     },
     {
       "category": "환율",
       "headlines": [
-        "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - The Herald Journal",
-        "Asian stocks mostly rise after a tech-led rebound on Wall St... - seMissourian",
-        "South Korea Exports Hit $121.6B as Chips Drive 52% of Sales - EBC Financial Group"
+        "Warren Currency to South Korean Won Price Today | Live WARREN to KRW Converter & Exchange Rate - CryptoRank",
+        "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption - Chicago Tribune",
+        "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - The Herald Journal"
       ]
     },
     {
