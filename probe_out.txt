@@ -1,0 +1,15 @@
+Thu Dec  3 04:41:21 UTC 2026
+--- dns
+nodns
+--- rest
+
+HTTP 000
+
+--- rpc
+
+HTTP 000
+
+--- auth
+
+HTTP 000
+Could not resolve host: bmheoocphdomdvhmskee.supabase.co
