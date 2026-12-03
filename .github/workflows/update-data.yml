@@ -18,6 +18,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q curl_cffi pypdf
+      - name: 로그인 서버(Supabase) 깨우기 — 무료 플랜 자동 일시정지 방지
+        run: curl -sS -m 20 -o /dev/null -w "supabase %{http_code}\n" -X POST https://bmheoocphdomdvhmskee.supabase.co/rest/v1/rpc/board_status -H "apikey: sb_publishable_63Jy7CW2uHLy8vtdqX6k2w_4gh_tlv-" -H "Content-Type: application/json" -d '{}' || true
       - run: python scripts/update_data.py
       - run: python scripts/update_sus316.py || echo 'sus316 skipped'
       - run: python scripts/update_alloy.py || echo 'alloy skipped'
