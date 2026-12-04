@@ -21,6 +21,8 @@ const MATS=[
   {id:'zn', name:'아연 (LME)', cur:'USD', unit:'$/t', srcs:[['lme','zn',v=>v,'LME']]},
   {id:'pb', name:'납 (LME)', cur:'USD', unit:'$/t', srcs:[['lme','pb',v=>v,'LME']]},
   {id:'sn', name:'주석 (LME)', cur:'USD', unit:'$/t', srcs:[['lme','sn',v=>v,'LME']]},
+  {id:'pp', name:'폴리프로필렌 PP (DCE)', cur:'CNY', unit:'¥/t', srcs:[['data','pp',v=>v,'DCE']]},
+  {id:'pe', name:'폴리에틸렌 LLDPE (DCE)', cur:'CNY', unit:'¥/t', srcs:[['data','pe',v=>v,'DCE']]},
   {id:'br', name:'브렌트유 (플라스틱 원가)', cur:'USD', unit:'$/bbl', perKg:false, srcs:[['data','pl',v=>v,'Investing']]},
   {id:'custom', name:'직접 입력 (DB에 없음)', cur:'', unit:'', srcs:[]},
 ];
@@ -30,7 +32,7 @@ if(AL){ const at=MATS.length-1;
   MATS.splice(at,0,...AL.FAM.map(f=>({id:'x_'+f.id, name:'합금 · '+f.names.join(' / '), grp:'alloy', cur:'USD', unit:'$/t', srcs:[['alloy',f.id,v=>v,'합금시세(GUESS)']]}))); }
 const MAT=Object.fromEntries(MATS.map(m=>[m.id,m]));
 const nk=v=>String(v??'').toLowerCase().replace(/[\s()·_\-\/.]/g,'');
-const ALIAS={'구리':'cu','동':'cu','copper':'cu','cu':'cu','알루미늄':'al','aluminum':'al','aluminium':'al','al':'al','니켈':'ni','nickel':'ni','ni':'ni',
+const ALIAS={'pp':'pp','폴리프로필렌':'pp','polypropylene':'pp','pe':'pe','lldpe':'pe','폴리에틸렌':'pe','polyethylene':'pe','구리':'cu','동':'cu','copper':'cu','cu':'cu','알루미늄':'al','aluminum':'al','aluminium':'al','al':'al','니켈':'ni','nickel':'ni','ni':'ni',
   '철강':'st','강판':'st','열연':'st','steel':'st','hrc':'st','철광석':'io','ironore':'io','shfe304':'ss','스테인리스':'x_ss304','스테인레스':'x_ss304','stainless':'x_ss304','sus316할증료':'s316','316할증료':'s316',
   'sus316':'x_ss316','sus316l':'x_ss316','316l':'x_ss316','sts316':'x_ss316','sts316l':'x_ss316','sts304':'x_ss304','sus304':'x_ss304','ss304':'x_ss304','sus':'x_ss304','sus303':'x_sus303','sts303':'x_sus303',
   'a5052':'x_a5052','al5052':'x_a5052','5052':'x_a5052','al5083':'x_a5083','a5083':'x_a5083','5083':'x_a5083','al6061':'x_a6061','a6061':'x_a6061','6061':'x_a6061','al6061t6':'x_a6061','a6061t6':'x_a6061','al6061t651':'x_a6061','a6061t651':'x_a6061',

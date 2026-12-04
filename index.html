@@ -854,7 +854,7 @@ footer a{color:var(--ink-2)}
 <script src="./alloy.js?v=20261104-2"></script>
 <script src="./costs.js?v=20261104-2"></script>
 <script src="./lab.js?v=20261104-2"></script>
-<script src="./lab-price-review.js?v=20261104-2"></script>
+<script src="./lab-price-review.js?v=20261204-1"></script>
 <script src="./lab-equip.js?v=20261104-2"></script>
 <script>
 const STANDALONE=!window.claude;
@@ -947,10 +947,9 @@ const TILES = [
    deltas:[['추가 하락','down'],['美 선물 +0.47%','up']],
    ref:'US 열연코일 선물: $1,292 $/st (10/23, +0.47%) · Investing', stock:'中 HRC 연평균 ¥3,270/t (Platts)',
    src:'Investing US Steel Coil', url:'https://kr.investing.com/commodities/us-steel-coil-futures-historical-data', range:[300,3000], refName:'US 열연코일 선물', refUnit:'$/st'},
-  {id:'pl', name:'플라스틱', code:'PE Fut. China', px:8781, cur:'¥', unit:'¥/t', kg:false, refOnly:true,
-   sub:'中 PE 선물 10/11', status:'fresh', stLabel:'Investing 참고지표',
-   deltas:[['PE 주간 +7.0%','up'],['브렌트 -1.34%','down']],
-   ref:'원가 지표: 브렌트유 $110.20 $/bbl (10/26 19:28, -1.34%) · Investing', stock:'PP 中 FOB $1,360.8/t (8월)',
+  {id:'pl', name:'플라스틱', code:'DCE PP', px:9428, cur:'¥', unit:'¥/t', kg:false, refOnly:true,
+   sub:'12/03 · DCE', status:'fresh', stLabel:'DCE 최신',
+   deltas:[], ref:'원가 지표: 브렌트유', stock:'대련상품거래소 PP·LLDPE 선물 연속물 · 위안/t',
    src:'Investing 브렌트유', url:'https://kr.investing.com/commodities/brent-oil-historical-data', range:[30,250], refName:'원가 지표: 브렌트유', refUnit:'$/bbl'},
 ];
 const FX_ITEM={id:'fx', name:'원/달러', url:'https://kr.investing.com/currencies/usd-krw-historical-data', range:[900,2000]};
@@ -981,6 +980,13 @@ function renderTiles(){
       ref = `${t.refName}: $${fmt(L.price,2)} ${t.refUnit} (${L.asOf||'시각 미표시'}${L.chg!=null?`, ${L.chg>0?'+':''}${L.chg}%`:''}) · Investing`;
       st='new'; stl='참고지표 업데이트';
     }
+    if(t.id==='pl' && LIVE.pp){ const P=LIVE.pp, E=LIVE.pe;
+      px=P.price; sub=`PP · ${P.asOf||''} · DCE`; st='new'; stl='방금 업데이트';
+      deltas = P.chg!=null ? [[`PP ${P.chg>0?'+':''}${P.chg}%`, pctCls(P.chg)]] : [];
+      if(E && E.chg!=null) deltas.push([`PE ${E.chg>0?'+':''}${E.chg}%`, pctCls(E.chg)]);
+      if(!L) ref='원가 지표: 브렌트유 (브렌트유 탭 참고)';
+    }
+    const stock = t.id==='pl' && LIVE.pe ? `PE(LLDPE) ¥${fmt(LIVE.pe.price)}/t · ${LIVE.pe.asOf||''} · DCE` : t.stock;
     let CNY=199, EUR=1490; try{ CNY=FXLIVE.cnykrw?.price||199; EUR=FXLIVE.eurkrw?.price||1490; }catch(e){} const krw=t.id==='mw' ? '≈ '+fmt(px*209)+' 원/월 (주 40시간·209시간 기준)' : t.eur ? '≈ '+fmt(px*EUR/1000)+` 원/kg (EUR ${fmt(EUR,1)}원)` : t.kg ? '≈ '+fmt(px*KRW/1000)+' 원/kg' : '≈ '+fmt(px*CNY/1000)+` 원/kg (CNY ${fmt(CNY,1)}원)`;
     return `
     <div class="tile" data-id="${t.id}">
@@ -991,7 +997,7 @@ function renderTiles(){
       <div class="sub">${sub}</div>
       <div class="delta">${deltas.map(([s,c])=>`<span class="${c}">${arrow(c)} ${s}</span>`).join('')}</div>
       <div class="ref">${ref}</div>
-      <div class="stock">${t.stock}</div>
+      <div class="stock">${stock}</div>
       <div class="src"><a href="${t.id==='s316'&&S316?S316.last.src:t.url}" target="_blank" rel="noopener">${t.src}</a></div>
     </div>`;}).join('');
   $('krwNote').textContent = LIVE.fx ? `${fmt(KRW,2)}원, Investing ${LIVE.fx.asOf||''}` : '1,323.1원, 10/26 서울 종가';
@@ -1036,7 +1042,7 @@ function nowStr(){ const d=new Date(); return `${d.getMonth()+1}/${d.getDate()} 
 function setRunning(on){ $('updRun').disabled=on||!updSel.size; $('updRun').textContent = on ? 'Claude가 조회 중…' : (updSel.size===UPD_ITEMS.length?'전체 시세 업데이트':`선택한 ${updSel.size}개 시세 업데이트`);
   $('topUpd').disabled=on; $('topUpd').textContent=on?'업데이트 중…':'업데이트'; if(on){ $('barSt').textContent='Claude가 데이터를 가져오는 중'; $('barSt').className='barst run'; } }
 function applyRemote(d){
-  const ids=['cu','ni','ss','io','ao','qz','qzi','al','st','pl','fx'];
+  const ids=['cu','ni','ss','io','ao','qz','qzi','al','st','pl','pp','pe','fx'];
   LIVE={};
   ids.forEach(id=>{ const v=d[id]; if(v && isFinite(Number(v.price))) LIVE[id]={price:Number(v.price), chg:v.chg==null?null:Number(v.chg), asOf:String(v.asOf||''), at:String(v.at||'')}; });
   if(LIVE.fx) KRW=LIVE.fx.price;
@@ -1077,11 +1083,11 @@ var YEAR_HOOKS=[];
 function fxMin(){ try{ const ds=Object.values(FXH).flatMap(c=>(c.s||[]).map(p=>p.d)).sort(); return ds.length?ds[0].slice(0,7):DMIN; }catch(e){ return DMIN; } }
 function applyHistory(h){
   if(!h) return;
-  const map={cu:'cu',ni:'ni',ss:'ss',io:'io',ao:'ao',qz:'qz',qzi:'qzi',al:'al',st:'st',pl:'br',fx:'fx'};
+  const map={cu:'cu',ni:'ni',ss:'ss',io:'io',ao:'ao',qz:'qz',qzi:'qzi',al:'al',st:'st',pl:'br',pp:'pp',pe:'pe',fx:'fx'};
   if(h.lastDay) HLAST=String(h.lastDay);
   Object.entries(map).forEach(([src,dst])=>{ const v=h[src]; if(v && Array.isArray(v.avg) && v.avg.length>3){ HIST[dst]=v.avg.map(x=>x==null?null:Number(x)); HM0[dst]=v.m0||'2024-01'; } });
   try{
-    TREND.cu.s=buildSeries('cu',LB,'COMEX'); TREND.ni.s=buildSeries('ni'); if(HIST.ss) TREND.ss.s=buildSeries('ss',v=>v,'SHFE'); if(HIST.io) TREND.io.s=buildSeries('io',v=>v,'KOMIS'); if(HIST.ao) TREND.ao.s=buildSeries('ao',v=>v,'SHFE'); if(HIST.qz) TREND.qz.s=buildSeries('qz',v=>v,'SMM'); if(HIST.qzi) TREND.qz.s2=buildSeries('qzi',v=>v,'SMM 수입'); TREND.al.s=buildSeries('al'); TREND.st.s=buildSeries('st'); TREND.br.s=buildSeries('br'); TREND.fx.s=buildSeries('fx');
+    TREND.cu.s=buildSeries('cu',LB,'COMEX'); TREND.ni.s=buildSeries('ni'); if(HIST.ss) TREND.ss.s=buildSeries('ss',v=>v,'SHFE'); if(HIST.io) TREND.io.s=buildSeries('io',v=>v,'KOMIS'); if(HIST.ao) TREND.ao.s=buildSeries('ao',v=>v,'SHFE'); if(HIST.pp){ TREND.pl.s=buildSeries('pp',v=>v,'DCE'); TREND.pl.s2=HIST.pe?buildSeries('pe',v=>v,'DCE'):null; } if(HIST.qz) TREND.qz.s=buildSeries('qz',v=>v,'SMM'); if(HIST.qzi) TREND.qz.s2=buildSeries('qzi',v=>v,'SMM 수입'); TREND.al.s=buildSeries('al'); TREND.st.s=buildSeries('st'); TREND.br.s=buildSeries('br'); TREND.fx.s=buildSeries('fx');
     FXH.usdkrw.m=HIST.fx; FXH.usdkrw.m0=HM0.fx;
     ['eurkrw','jpykrw','cnykrw','eurusd'].forEach(k=>{ const v=h[k]; if(v && Array.isArray(v.avg) && v.avg.length>3){ FXH[k].m=v.avg.map(x=>x==null?null:(k==='jpykrw'?Number(x)*100:Number(x))); FXH[k].m0=v.m0||'2024-01'; } });
     Object.values(FXH).forEach(c=>{ c.s=seriesFrom(c.m, c.m0||'2024-01'); });
@@ -1257,8 +1263,7 @@ const TREND = {
   mw:{label:'최저임금', unit:'원', note:'최저임금위원회 고시 시간급, 원. 2027년은 10,700원(+3.7%)으로 확정됐습니다. 업체 임률·공수 단가의 인상 요구를 볼 때 기준선으로 씁니다.', s:[[2018,7530],[2019,8350],[2020,8590],[2021,8720],[2022,9160],[2023,9620],[2024,9860],[2025,10030],[2026,10320]].map(([y,v])=>({d:`${y}-01-15`,v,n:`${y}년 최저임금(시급)`}))},
   st:{label:'철강', unit:' $/st', note:'Investing 미국 열연코일(HRC) 선물 월평균, 쇼트톤당 달러. 중국 열연 가격과는 다른 지표입니다.', s:buildSeries('st')},
   io:{label:'철광석', unit:' $/t', note:'KOMIS(한국광해광업공단) 철광석 분광 Iron Ore Fines 62% Fe, CNF China 월평균, USD/t. 철강 원료 가격입니다.', s:[]},
-  pl:{label:'플라스틱(PP)', unit:' $/t', note:'중국 PP FOB 월간 가격(Procurement Resource). Investing에는 PP·PE 지표가 없어 2026년 1~8월만 있습니다. 원가 흐름은 브렌트유 탭을 함께 보세요.',
-    s:[{d:'2026-01-15',v:941.74,n:'1월'},{d:'2026-03-15',v:1264.12,n:'3월'},{d:'2026-04-15',v:1431.68,n:'4월'},{d:'2026-06-15',v:1434,n:'6월'},{d:'2026-07-15',v:1274.21,n:'7월'},{d:'2026-08-15',v:1360.83,n:'8월'}]},
+  pl:{label:'플라스틱(PP·PE)', unit:' ¥/t', l1:'PP', l2:'PE(LLDPE)', note:'대련상품거래소(DCE) 폴리프로필렌(PP)·선형저밀도 폴리에틸렌(LLDPE) 선물 연속물 월평균, 위안/t. 매일 자동 갱신됩니다. 원가 흐름은 브렌트유 탭을 함께 보세요.', s:[]},
   br:{label:'브렌트유', unit:' $/bbl', note:'Investing 브렌트유 선물 월평균. 플라스틱 원가 지표입니다. 10월은 26일까지의 평균입니다.', s:buildSeries('br')},
   fx:{label:'원/달러', unit:'원', note:'Investing USD/KRW 월평균. 10월은 26일까지의 평균입니다.', s:buildSeries('fx')},
 };
