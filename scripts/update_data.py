@@ -107,7 +107,7 @@ def komis_iron():
     price = float(day.get("cmercPrc") or st["CRTRYMD"]["cmercPrc"])
     prices["io"] = {"price": round(price, 2), "chg": float(day.get("flctnPrcnt") or 0), "asOf": f"{ymd[4:6]}/{ymd[6:8]}" if len(ymd) == 8 else "", "at": stamp, "src": "KOMIS"}
 # 알루미나: 상하이선물거래소(SHFE) 알루미나(AO) 연속물, 위안/t (2023.6 상장)
-def sina_monthly(sym, key, src):
+def sina_monthly(sym, key, src, ex="SHFE"):
     url = "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_x=/InnerFuturesNewService.getDailyKLine"
     r = s.get(url, params={"symbol": sym}, headers={"Referer": "https://finance.sina.com.cn/"}, timeout=30)
     t = r.text; arr = json.loads(t[t.find("(") + 1:t.rfind(")")])
@@ -121,11 +121,17 @@ def sina_monthly(sym, key, src):
         if m > 12: y, m = y + 1, 1
     history[key] = {"m0": ms[0], "avg": [round(sum(g[k]) / len(g[k]), 2) if k in g else None for k in allm], "src": src}
     (d1, v1), (_, v0) = rows[-1], rows[-2]
-    prices[key] = {"price": round(v1, 2), "chg": round((v1 / v0 - 1) * 100, 2), "asOf": d1[5:].replace("-", "/"), "at": stamp, "src": "SHFE"}
+    prices[key] = {"price": round(v1, 2), "chg": round((v1 / v0 - 1) * 100, 2), "asOf": d1[5:].replace("-", "/"), "at": stamp, "src": ex}
 try:
     sina_monthly("AO0", "ao", "SHFE 알루미나(AO) 연속물 (Sina Finance)")
 except Exception as e:
     print("alumina skipped", repr(e), file=sys.stderr)
+# 플라스틱: 대련상품거래소(DCE) 폴리프로필렌(PP)·선형저밀도 폴리에틸렌(LLDPE) 선물 연속물, 위안/t
+for sym, key, nm in (("PP0", "pp", "폴리프로필렌(PP)"), ("L0", "pe", "폴리에틸렌(LLDPE)")):
+    try:
+        sina_monthly(sym, key, f"DCE {nm} 연속물 (Sina Finance)", "DCE")
+    except Exception as e:
+        print(key, "skipped", repr(e), file=sys.stderr)
 
 # 고순도 석영사: SMM 공개 가격 페이지 (과거 시계열은 로그인 필요 → 매일 값 누적)
 def smm_quartz():
