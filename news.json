@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-10T07:59+09:00",
+  "updatedAt": "2026-12-10T19:53+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
   "errors": [],
   "items": [
+    {
+      "date": "2026-12-10",
+      "category": "구리",
+      "title": "US stock overhang tests copper’s tight market - ing think",
+      "source": "ing think",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWdVY0NrUVdzR2pxa082WnN4d0M0MmRnckRaM3d0TEJHNFhMU1hydm43dTVYMEo3SVNlUkwzVno2cHVuMDdCenJ6aTM4UmlxMDBtX0dscE10bGFfWF8zbjZPX244M3JqQVVidFRETDNLOHhNZ01UaVRDSF84R3RvTWV2ek1scmVTZDYtcW5EdE5HUzVhdFBpNjV4TEs0LXpXanZBd2JqOFJnUQ?oc=5"
+    },
     {
       "date": "2026-12-10",
       "category": "니켈",
@@ -27,11 +34,32 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcWdMMGtadmlZd2ZKMjQtSmp4MTRXVjJOZjZaemxLWi0yYzRKY1BEU0otMGdRWGVyaHZVaVpySUtMcHp4WkRkQlZDcWJEa3JkbkVzeXI4TW96bVNrM01VWDIxWFg0ZzBmSmVqZHJMSUVNYms2clJpN0ZIVkQ1QXpYX0JjNTNFMjdleWdWd204Y2UybzVQR09vVTIyWkpxUDZnUmc?oc=5"
     },
     {
+      "date": "2026-12-10",
+      "category": "알루미늄",
+      "title": "Alcoa’s Hillside Aluminium deal clears SA competition hurdle - thenational.co.za",
+      "source": "thenational.co.za",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFhYd2tTM2ZIcU1rbzNOd1dCTWo2QkJyQ2NhZTZrYUN5TThCNmVKWFZwWFdJZmQtNjBiV1ZkOGlBQ0RWSG5wdTQxMG9fRzh6ZWphU2k1VVdFRVVCcmJRSndSczZIVWVMWnZNTkY0YUtVTnZFdWY1VXNHSzNYMkdaUjcyVXlqcGVkOWxqWEo0SHp5cmpwYXYyNE1GVndsLUkybFFHZm93?oc=5"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "반도체",
+      "title": "Topco Scientific Leads 12 Taiwan-US Supply Chain Partners to SEMICON Japan, Tripling Partner Count in Three Years - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2I0anFVTE54b0VDQXpKUEF2REY4eW10Wi1JdjJtQkwwZTExbThJZDFLOXMxTGFaUnF1MWU0a3gyeVZ3bHZ3UkNKTkhZdmNDWjY3RDBzZGxNRjlLQ1NqZDhzUWN4VVpsSHZ4aFdyMmdLc1F3YkE?oc=5"
+    },
+    {
       "date": "2026-12-09",
       "category": "구리",
       "title": "Copper Price Update: Q2 2025 Review - What's Next for the Red Metal? - Investing News Network",
       "source": "Investing News Network",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnF2MEVNcHBVTnh5VU5UMmVqZlZhMlg4cDFOdDZmakxnc1RZbHJhU2l4ZFdxOWxvQS0ydDUzcm16YUxlOHNrZEc0bkhoU2N3Q1hIeHpXY0pVYVFnOHlSQzlPNUtmamU5eGdRaWpZYjI1aUFnU2xUX3d3NVB0UlJRVDFNLUdwcEZIMWNXNXZIa0hIX2Vhak4yVkZCNU1UU0pJS3pTeXlpTE40Zw?oc=5"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "구리",
+      "title": "Copper price claws back ground on China supply squeeze, import jump - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWNtN1dvUGdzSHlCbXdyS3d0blpPVkFzR0hmQjk3TkEzSTc1MnM5eTkyOC04cFp5VlFCOTlUOEtOdWlvTWN1cGhBVzA1Y0hJdnlZZzRSb0hIYU1DdkFMLWpOU3NsMzQ3NDNQdDd0ZFRUT2ZpQXpoSm55N2hlVFRnbVdGXzFIR0tjRG53SERPNUNUODA3T1F3b2hn?oc=5"
     },
     {
       "date": "2026-12-09",
@@ -43,9 +71,9 @@
     {
       "date": "2026-12-09",
       "category": "구리",
-      "title": "Copper price claws back ground on China supply squeeze, import jump - Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWNtN1dvUGdzSHlCbXdyS3d0blpPVkFzR0hmQjk3TkEzSTc1MnM5eTkyOC04cFp5VlFCOTlUOEtOdWlvTWN1cGhBVzA1Y0hJdnlZZzRSb0hIYU1DdkFMLWpOU3NsMzQ3NDNQdDd0ZFRUT2ZpQXpoSm55N2hlVFRnbVdGXzFIR0tjRG53SERPNUNUODA3T1F3b2hn?oc=5"
+      "title": "Rio Tinto (RIO.US) bets on the surge in copper demand driven by the AI era! The company is investing $2.9 billion to expand a major U.S. copper mine, extending operations at the century-old site until 2041. - 富途牛牛",
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUJBUkVEVHFHR3RLNjMyR3drYVNJRmszQXZka0xRdjdTYTJ4dDJBRWRfUVJuX2RSc2Nub1dBUUs0QWdHa3hrTlRWNEFkN2dXaEtIS0trbUxYUGFXLTBQTHg0UVoxLUZ6aERVSXRUVjROVnFEWTVmYktkQ2hDMUpMVmllZnpqYVdwYWs5RkYtLXItWkF2dUFLOA?oc=5"
     },
     {
       "date": "2026-12-09",
@@ -91,13 +119,6 @@
     },
     {
       "date": "2026-12-09",
-      "category": "구리",
-      "title": "Rio Tinto (RIO.US) bets on the surge in copper demand driven by the AI era! The company is investing $2.9 billion to expand a major U.S. copper mine, extending operations at the century-old site until 2041. - 富途牛牛",
-      "source": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUJBUkVEVHFHR3RLNjMyR3drYVNJRmszQXZka0xRdjdTYTJ4dDJBRWRfUVJuX2RSc2Nub1dBUUs0QWdHa3hrTlRWNEFkN2dXaEtIS0trbUxYUGFXLTBQTHg0UVoxLUZ6aERVSXRUVjROVnFEWTVmYktkQ2hDMUpMVmllZnpqYVdwYWs5RkYtLXItWkF2dUFLOA?oc=5"
-    },
-    {
-      "date": "2026-12-09",
       "category": "환율",
       "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - New Haven Register",
       "source": "New Haven Register",
@@ -126,13 +147,6 @@
     },
     {
       "date": "2026-12-08",
-      "category": "알루미늄",
-      "title": "Hindalco awards Rs 204.5-crore contract to HCC for second expansion phase - Industry Odisha",
-      "source": "Industry Odisha",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXlwaUltd3o2cHRteEc2a1BWeUE0bC1VX1AtY2lZcjJnVmF4bEhDQ0RqV2U3RnNjaVM4aTFEQW1lTm1POHlUMVJmYmlfNzM2M2hDSXZXZ19DOUVtODR5eGgxQ3VnZy1ubXU0a003VVpTYnVSNE95NU1fc1JXVnl2eFdoSUIyR3dXNEd4Vk9hczM5dW5RVmliUENWbVdUVndGUHFTSFRTdUsxeDhkQ1dsME9yTQ?oc=5"
-    },
-    {
-      "date": "2026-12-08",
       "category": "철강",
       "title": "Nucor raised its hot-rolled coil price by $20/t again - GMK Center",
       "source": "GMK Center",
@@ -148,6 +162,13 @@
     {
       "date": "2026-12-08",
       "category": "알루미늄",
+      "title": "Hindalco awards Rs 204.5-crore contract to HCC for second expansion phase - Industry Odisha",
+      "source": "Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXlwaUltd3o2cHRteEc2a1BWeUE0bC1VX1AtY2lZcjJnVmF4bEhDQ0RqV2U3RnNjaVM4aTFEQW1lTm1POHlUMVJmYmlfNzM2M2hDSXZXZ19DOUVtODR5eGgxQ3VnZy1ubXU0a003VVpTYnVSNE95NU1fc1JXVnl2eFdoSUIyR3dXNEd4Vk9hczM5dW5RVmliUENWbVdUVndGUHFTSFRTdUsxeDhkQ1dsME9yTQ?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "알루미늄",
       "title": "[SMM Aluminum] Nemak's new Georgia aluminium plant brings $184m investment and 250-jobs, with production for BMW - Shanghai Metals Market",
       "source": "Shanghai Metals Market",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQd2xXU1MxVzZNX3dzcTBDNEZmOVpmMFhDS0pqTUcxcGU4dGxHd0tVX0FURGVVMWszOWphaWdFY0EwT05RcExHV3BnLTh3OHUweU5rVHk3dFVOUjh2YWdkMzg0Y1BHZmpkU3M3OWVXYXJGZ0NSWDFsSkxWRHF2NUppQ2E1NnkyNEpaRWpaZzIzZjlPTC1helg1M2o5NFllaDBWZ2pxZ0JRMUg2NkpZM0UwN2RmOWtMM19iTU1kOXlIM2VNWnd3eFhFX3k1RFpSa1hQdGJtcF9MUnhKT2NhT1NrSFcyRVltZkFqVFRvcW8xTHMyNVROX0E3aDBmOVBzQ1BwSVJfOTJyblJ6bm9rZmZR?oc=5"
@@ -158,13 +179,6 @@
       "title": "Wall Street gains ground following a two-day sell-off - KSN-TV",
       "source": "KSN-TV",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmtQcFJjNEN5MEx0b05STHk3QUlfRHM3WmpPWEJPQ21mWWxZYktLZUtTMy1YSzZzMGpDRU1ZYnZ4eTNMYXQ4RUFkbHZDTV83aHgzQUp5bzZkbzdsZVZmSndSWnFBTEVwY0tYN0ljaDA1cHdqdUNUbTJYbHR6WTNNLVhzYVhrUmVheGZsV2dvVVNFVEh2R3dLNzVtSEc0UmplWGllZm85NTBUYklPWjlCek9R0gG3AUFVX3lxTE5Vb2JYOTFBUDQ1cVY5N3RPUjVNMmw3ZE0xVWFfMEFwZ3ZKMlRYaEladEJZYmlYaGIwYTktSDdTX01fOVE1ajVveFBaZGtqZ2kwQ3M5dm55bU1Yd3Z3dTk0RHBpS0tTR2lINkIySTcxUUE0WmZtNWxQcXlac04yNnFQS0d6cW5vcm5KLVRwaktpUE04X0ZRSmtLQ2IzbFprVGdWTV9CWHMwSVR0TTBUMl9STHEtNzVESQ?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "구리",
-      "title": "Copper Price Today - Business Insider",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVRGU2Y2tJY3hvU3llSHBUYWY5dGdiVEdzQkxEdXNMUndyeC1GTHdyRFFjUEFUQk50anpCMS0zbWdDbVExeVVMUXY5eUdZcXdna2FRZ2FPQnRuXzRIdS1vMUVFUUhaN3ZPNG9BR0c3OW9XQQ?oc=5"
     },
     {
       "date": "2026-12-07",
@@ -210,6 +224,20 @@
     },
     {
       "date": "2026-12-07",
+      "category": "반도체",
+      "title": "Semiconductor Equipment Makers Ramp Production Ahead of Expected AI-Driven Order Growth - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaWVkRGpoSHRHNEdLVjNQQjFpeXc2cmVFOGtZLVBDbm1ZRUdKVU5JX3pJRjF6Skc2bmg3WXJZWUJhc01RUF95amFROUhEMVhlaFh1WU1jbkZ0WDZjc1prSVlRN3RKTnN4QzRMMERRUC1tSTZUeV8zenNGcVpEZ24yeGs3SlZsWkxQMnhKTUF2RFJKbGJHSHVaLU1xSktaX09yYjJnTS1PQVZ4UHNUOFJ3eXBCU3N2ZUZMM1RWM2x4VG1IYWJEVV9CMmdUeVdHcWtDam1FeFhZLVpmTWstRU1laS1xQ1h4ZjMzNFRlNE5UejdTYTh3SWVoNmFaN3hGRkRoQ1E?oc=5"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "구리",
+      "title": "Copper Price Today - Business Insider",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVRGU2Y2tJY3hvU3llSHBUYWY5dGdiVEdzQkxEdXNMUndyeC1GTHdyRFFjUEFUQk50anpCMS0zbWdDbVExeVVMUXY5eUdZcXdna2FRZ2FPQnRuXzRIdS1vMUVFUUhaN3ZPNG9BR0c3OW9XQQ?oc=5"
+    },
+    {
+      "date": "2026-12-07",
       "category": "니켈",
       "title": "CITIC Securities: Indonesia's RKAB quota data released; expectations of tighter nickel supply by 2027 intensify - Moomoo",
       "source": "Moomoo",
@@ -221,13 +249,6 @@
       "title": "CAD/USD - CME Group",
       "source": "CME Group",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VbVl4UmZ0VXRTR2ZHV2ZDLXpJeTZzRHVKMG1pQWlsOUNCdmlqNWFUQTNOV245U1FzQlJBdFJubmVSWnUzemFSU21Iam1YTW00SUtWXzhnRi05b3drUWJvbzJldlRQUQ?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "category": "반도체",
-      "title": "Semiconductor Equipment Makers Ramp Production Ahead of Expected AI-Driven Order Growth - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaWVkRGpoSHRHNEdLVjNQQjFpeXc2cmVFOGtZLVBDbm1ZRUdKVU5JX3pJRjF6Skc2bmg3WXJZWUJhc01RUF95amFROUhEMVhlaFh1WU1jbkZ0WDZjc1prSVlRN3RKTnN4QzRMMERRUC1tSTZUeV8zenNGcVpEZ24yeGs3SlZsWkxQMnhKTUF2RFJKbGJHSHVaLU1xSktaX09yYjJnTS1PQVZ4UHNUOFJ3eXBCU3N2ZUZMM1RWM2x4VG1IYWJEVV9CMmdUeVdHcWtDam1FeFhZLVpmTWstRU1laS1xQ1h4ZjMzNFRlNE5UejdTYTh3SWVoNmFaN3hGRkRoQ1E?oc=5"
     },
     {
       "date": "2026-12-07",
@@ -252,17 +273,17 @@
     },
     {
       "date": "2026-12-05",
-      "category": "구리",
-      "title": "Copper Prices Today | Current Live Spot Price of Copper Per Pound - SD Bullion",
-      "source": "SD Bullion",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kOTlLN2J1VTU0RWJIVF9SWXV5U3I4bk1sOWNVUXg1X28tV2ZDNzNMU0hvRGltcEU0eTVyd2t5X3JlMEkxYWp1VFVR?oc=5"
-    },
-    {
-      "date": "2026-12-05",
       "category": "알루미늄",
       "title": "Aluminium Industry Outlook 2027: Supply, Prices and Global Market Trends - AL Circle",
       "source": "AL Circle",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTHNVdlJKcURfV0h5eXpuV3pqMEsxVE80S2RtT3NORnVYd2VBWktKeGhVMHdtZDlyVkMybVdrYUYzcC14X0xsRllFZ3lsTUtqUDBDWnJMV3JBYTNMX0lpRGF2LVIwTTRHOS1CYTZxUUdtcVVacFFZcVNRbEZtOWdfT3h3WGxpNmtTRFo1eHNOY2MzSVlqd0xnZTdOUWkzTmZ1bXNJM3NMSnZqMGZ2S2FIVWh2Uk12WFA0YkZEYXhjT1JNd1NFZV81a2k1WlBQWWxKVFdwVXN0LTEycWxlVFJrZ21kZndmYlozMjBWblpQS2lXOXBFMGtRU3REZzdhTkpnQkE?oc=5"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "구리",
+      "title": "Copper Prices Today | Current Live Spot Price of Copper Per Pound - SD Bullion",
+      "source": "SD Bullion",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kOTlLN2J1VTU0RWJIVF9SWXV5U3I4bk1sOWNVUXg1X28tV2ZDNzNMU0hvRGltcEU0eTVyd2t5X3JlMEkxYWp1VFVR?oc=5"
     },
     {
       "date": "2026-12-05",
@@ -291,6 +312,13 @@
       "title": "3 Steel Producer Stocks to Watch Amid Industry Headwinds - Yahoo Finance",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXpDZ25xc2pwald1eEluYmV6Q29wcmVYTjVHejJZOXVReWY3TjlWRVpKUGZ1RmVSTUtwWVBXUkNkY1AwakZpUlozWV9GdllaMEw2Mk52TnREVEF0TUNYNVlqZXNUY2NuSGVtdEJXWkdZNlVLRU9KaWlUV055R2doWEJwZHR4ZV8tV29SUzRicjlfZThaVDJoMVJ3?oc=5"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "환율",
+      "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzZya1NwOVJycFNEZ1VpM2h4a3lLYl83bHVwT01NcG90YV9POTBKN0FuSER2N2tIUUhTTVl3b2xnNWE2OGVVVmxzb2dNVXVxSy1nOEtrTUF5eU0zYVczRGhxWjYzWVhNRVhwU0dXRFpjWHhVOWtTeDJDelZyNURZYndvcVFtR3RTYzMwaXFZYUpkSEFUM0t4NUJEN09wc0hmSlR3bjVMNHVmZHIwbUNabg?oc=5"
     },
     {
       "date": "2026-12-04",
@@ -3965,8 +3993,8 @@
     {
       "category": "구리",
       "headlines": [
+        "US stock overhang tests copper’s tight market - ing think",
         "Copper Price Update: Q2 2025 Review - What's Next for the Red Metal? - Investing News Network",
-        "Copper Price Divergence Emerges as Mining Giant Locks In Long-Term Supply - NAI500",
         "Copper price claws back ground on China supply squeeze, import jump - Mining.com"
       ]
     },
@@ -3981,9 +4009,9 @@
     {
       "category": "알루미늄",
       "headlines": [
+        "Alcoa’s Hillside Aluminium deal clears SA competition hurdle - thenational.co.za",
         "Marubeni sees Japan aluminum premiums at $100-$250 in 2027 - Mining.com",
-        "Alumina supply economics remain central to aluminium smelter margins - kalkine.ca",
-        "Hindalco awards Rs 204.5-crore contract to HCC for second expansion phase - Industry Odisha"
+        "Alumina supply economics remain central to aluminium smelter margins - kalkine.ca"
       ]
     },
     {
@@ -4013,9 +4041,9 @@
     {
       "category": "반도체",
       "headlines": [
+        "Topco Scientific Leads 12 Taiwan-US Supply Chain Partners to SEMICON Japan, Tripling Partner Count in Three Years - BigGo Finance",
         "GRINM SICCAS Semiconductor Materials Center Explained - Rare Earth Exchanges",
-        "US MATCH Act could open US$140 billion semiconductor opportunity for India, analyst says - digitimes",
-        "What TSMC's Arizona Expansion Means for America's Bid to Build a Complete Chip Ecosystem - 天下雜誌"
+        "US MATCH Act could open US$140 billion semiconductor opportunity for India, analyst says - digitimes"
       ]
     }
   ],
