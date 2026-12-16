@@ -1,10 +1,38 @@
 {
-  "updatedAt": "2026-12-16T12:24+09:00",
+  "updatedAt": "2026-12-16T18:59+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
   "errors": [],
   "items": [
+    {
+      "date": "2026-12-16",
+      "category": "구리",
+      "title": "Fed-Driven Copper Selloff Leaves Mines Holding Pricing Power Over Smelters - Crux Investor",
+      "source": "Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVBHSDkwMjFwTi1lVjBfODZrRjZRcVpwZUIwd3RzZ2JmR1FWR0kwNU1YSGtLa3lnd1dOZ1JMZS1qWlhQZHk0ZURqc19fTkdYV2I1bGo5YUVzUllKQjBsMk9FVGJsd1h3clp0bk1Td2t3d3UtelBQenhIejQ5YWR2NHFtUEtVWlQ5OGhLTmo3Z1Z2Qldab3kzN1RuOFZySkxnMjVKZnRhTFlsQXViYUE?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "구리",
+      "title": "META_TITLE_QUOTE - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CWlQySnR5LVZRTkwtSlprMTVXQnJRUlN0THNSZ0R5Z2JfN0NrMUtyU0tmVkdHLXZKd2FEbFdTSnZEVElXcmlOUEptWjFmbVdR?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "니켈",
+      "title": "LME base metals mostly decline week on week; aluminium leads losses amid Fed pressure - Fastmarkets",
+      "source": "Fastmarkets",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFhTQzVOcEkyd0hxeGdzdk1vNE8xX2RlY1ctQ1BybGlGV04wMTVjQW9lS2l6OGZ1R0g5Y2l4bUdNUE1UV2xqbnNESFlraHBraWlXVGxhUUItVGNlNm85dmw0MG82Y1hTVXhIR2ppOGVQcmwwSm5NR0VtSEg2UjNTZGlMZmlUSGhVMDNIdS1BYU9GY3ByZUYxakgxSkhPZ0Nkc2Q5bjUxUDFHc3VxSlZwLUh6N2hsRks0dkg4aWhFSQ?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "환율",
+      "title": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEJzRVh3bDdrdGcyR0hyRU9JNldnSW9mYXdRNTVzNUFwTWxsTXdZR2E4UGxwMVJBOHppY05URVJkQW5vM3NoRnBLQmdzQVRWSllRSVdaWFRwUlFSUkpXdVZsaGpBYjdReEtWM043LThzSmJTSnc4c0tUYVJ1TkNqaFFEY3lEZTZqNnVqSjdxMjBkcXE4djJpZWhaWEFKT1NpT19OYTktVUMzSV95c3dr?oc=5"
+    },
     {
       "date": "2026-12-16",
       "category": "환율",
@@ -18,13 +46,6 @@
       "title": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
       "source": "Mining.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnVnbzJMa29aenJFTmlGSjZpOW1UcWN6aWVBX0lMRXNoRjhxa2N1TTBlZVN3ZDJ3WTR1Zm9PU29kQ0JiQmw5YUxPSTUxUHpYNlJkTzdYdWpMRGJ3M2hfNUFtSG5hcTUtVHBFUFV4SWJvOWRCd01qUDRlNWRJa0E5cUk4TW9BMW9oN216SmIwQnhUNkU?oc=5"
-    },
-    {
-      "date": "2026-12-15",
-      "category": "구리",
-      "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher - ChemAnalyst",
-      "source": "ChemAnalyst",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5"
     },
     {
       "date": "2026-12-15",
@@ -64,6 +85,13 @@
     {
       "date": "2026-12-15",
       "category": "구리",
+      "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher - ChemAnalyst",
+      "source": "ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "구리",
       "title": "Copper prices extend losses amid AI investment concerns - AzerNews",
       "source": "AzerNews",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DQ3pjWlBrZGJRS0VsV0R3TG1ZN2dLQlJpazZOVWJoMDBOQVYtSlVhN2g3QTUtdWlSUGhUQW1kZUVPNW9fWUpMZWJ4Z0FRR0lfMFdqemxldw?oc=5"
@@ -91,17 +119,17 @@
     },
     {
       "date": "2026-12-14",
-      "category": "철강",
-      "title": "Platts clarifies CBAM cost inclusion in the UK hot-rolled coil assessment - S&P Global",
-      "source": "S&P Global",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN3hCRFNSZ1NLRGkwb002YWZaS3NkZ2xEYmZYS0ZCQzFSbTZOR2FtQUJqZl9wMl9PdDBrdXVwTVpLM1doNW94ZHc2OGdjd21jTk5tZVRCRmlwNERKc0FOdjRvT29HM29pN3lXWi15TFJNLThKVDhKOTczalB1eUZNY2RXSlpUSGpLWlA3Z0xDU3VfNVR2bTZtdFpuV1hmVFNFNDJxekg3cFQyQkZhbnVybGR4TlNRTUF6MW0wQ2JHelBDY2x1ZjFqZzRmQ3B4c20td1BHRlRoSHVkTVR2RUlJLWltRHBweUNOVVUwUzhVU3l6SHV1M1FlUG1RSQ?oc=5"
-    },
-    {
-      "date": "2026-12-14",
       "category": "니켈",
       "title": "Indonesia tames nickel output but fails to lift prices - The Jakarta Post",
       "source": "The Jakarta Post",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2VGY1VPMTVHU2RWSTJyd05qSUV2cXNyN1Fkb3VMdXJiUGl4VWhfcDUyQ1ozcVlIYjk5ZkhsZU1DUkNnNHFwTkpJM2o1LXdXVmxxcXRyTXZ0T0tDWXBSTDloNW15d2VDQW93cDFPN0hEMkxRYy13bHpXZjUtMWVtekN6cnE2bGtNTXQ4TlhTMC00aVNXSTA2M0ZiYkRmOUFCVWw1S3Y4bw?oc=5"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "철강",
+      "title": "Platts clarifies CBAM cost inclusion in the UK hot-rolled coil assessment - S&P Global",
+      "source": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN3hCRFNSZ1NLRGkwb002YWZaS3NkZ2xEYmZYS0ZCQzFSbTZOR2FtQUJqZl9wMl9PdDBrdXVwTVpLM1doNW94ZHc2OGdjd21jTk5tZVRCRmlwNERKc0FOdjRvT29HM29pN3lXWi15TFJNLThKVDhKOTczalB1eUZNY2RXSlpUSGpLWlA3Z0xDU3VfNVR2bTZtdFpuV1hmVFNFNDJxekg3cFQyQkZhbnVybGR4TlNRTUF6MW0wQ2JHelBDY2x1ZjFqZzRmQ3B4c20td1BHRlRoSHVkTVR2RUlJLWltRHBweUNOVVUwUzhVU3l6SHV1M1FlUG1RSQ?oc=5"
     },
     {
       "date": "2026-12-14",
@@ -301,13 +329,6 @@
     },
     {
       "date": "2026-12-10",
-      "category": "구리",
-      "title": "Copper Prices Today 2026 | Live Chart, Forecast & Market Analysis - CarbonCredits.com",
-      "source": "CarbonCredits.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiUVp0dEQyN3VGY3E1YzR1R0sybTB4Y0tZX2NoaFY0V0RXMnEydUxJdW4tNE9Oa2g3TXNQMkstZHBxbUhqX1hhNWw0TkN1RlE0MnhkRGE1U0pVUQ?oc=5"
-    },
-    {
-      "date": "2026-12-10",
       "category": "니켈",
       "title": "Indonesia’s ore curbs offer nickel limited support - ING Think",
       "source": "ING Think",
@@ -340,6 +361,13 @@
       "title": "ASML Drops Sobering Warning for Semiconductor Investors - TradingView",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGRsVk1Fd096eXA0TFhBWFR6M0tpdHVGVlNkeGc4cWlJcFJld1MyNENMay1SanMzQWc0ZDh4MXBxMFNTTS1hbTZ3NnlUNkJ6SkhaejBQUjUwZExnNWJvaXZGa3VPN3VIX1RYOWxxR3RpM0F3REFGZTNwVUFXRjhwREhmQllXTEJqQy1tM1JhR1o0ZENSVTlLVHNBNGRVekpyLVI2VkpGX29Ld2U0TmptMmZ0eERLQQ?oc=5"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "구리",
+      "title": "Copper Prices Today 2026 | Live Chart, Forecast & Market Analysis - CarbonCredits.com",
+      "source": "CarbonCredits.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiUVp0dEQyN3VGY3E1YzR1R0sybTB4Y0tZX2NoaFY0V0RXMnEydUxJdW4tNE9Oa2g3TXNQMkstZHBxbUhqX1hhNWw0TkN1RlE0MnhkRGE1U0pVUQ?oc=5"
     },
     {
       "date": "2026-12-10",
@@ -392,6 +420,13 @@
     },
     {
       "date": "2026-12-09",
+      "category": "철강",
+      "title": "Italian hot-rolled coil prices rise on tight supply; Northern Europe mostly quiet - EUROMETAL",
+      "source": "EUROMETAL",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RZa1ZNcm1jSVBZVVVsMjlMWkVtaVlmWGdaMGR6dVhPcElFYkkydUR5QUU1dktqMjRrWFQ4WkliM1NLNlZkSmJCSkN2Q1lwZmlIeGc4cG1YMjBtaFBXT0xJci0yai04bGM5QmZaME15NFRLQnZuZ3JrdF9QVVVnLTRPdDdUWl96T2hId0Z2eTVWZ2ttUFVnNjNjVHh0S1g0OEUxSkln?oc=5"
+    },
+    {
+      "date": "2026-12-09",
       "category": "니켈",
       "title": "COMMENTARY: Indonesia tames nickel output but fails to lift prices - Reuters",
       "source": "Reuters",
@@ -403,13 +438,6 @@
       "title": "[SMM Nickel Intermediate Product Daily Review] December 9 MHP and high-grade nickel matte nickel prices fell while cobalt prices rose - Shanghai Metals Market",
       "source": "Shanghai Metals Market",
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdFM3YTl3b0JVQ3B0X3RfT0RiU3BTY2RvdlBJbFZqMEdVTHhDa0lDbWRWNVpRQlN2dlJLQ3BfQVJPUVdOeUVxNmU5bU9ROEF5SnpqTk96ckxuQUh6dzZYOTNRT0ZPNUhUTzI0LVRaOFBCU0p5bi1jVFFQYzVTLVQ3T3NKQ3NoUEhWdzZiaDk2LVJtai1fZ1hhT0FrM1M1X3FaODRuNndrQThmVWlLM3dzcDhsSzRvVEQxNEk4RHkxUEdqT3o0ckVGenlOZlZBcHR3c1RPSWhhcGppdjV4b29OVjUtVUF2OFdaZzhrZmlGZjV0YzVrX2p0WnlESjI1ZzREem0wMThUa0hwTWJMSWhKbFIzcTVqZ1huelFNTkVWR3F2NnhZT21BOERMa3kwV2s?oc=5"
-    },
-    {
-      "date": "2026-12-09",
-      "category": "철강",
-      "title": "Italian hot-rolled coil prices rise on tight supply; Northern Europe mostly quiet - EUROMETAL",
-      "source": "EUROMETAL",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RZa1ZNcm1jSVBZVVVsMjlMWkVtaVlmWGdaMGR6dVhPcElFYkkydUR5QUU1dktqMjRrWFQ4WkliM1NLNlZkSmJCSkN2Q1lwZmlIeGc4cG1YMjBtaFBXT0xJci0yai04bGM5QmZaME15NFRLQnZuZ3JrdF9QVVVnLTRPdDdUWl96T2hId0Z2eTVWZ2ttUFVnNjNjVHh0S1g0OEUxSkln?oc=5"
     },
     {
       "date": "2026-12-09",
@@ -4343,17 +4371,17 @@
     {
       "category": "구리",
       "headlines": [
-        "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
-        "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher - ChemAnalyst",
-        "Copper prices extend losses amid AI investment concerns - AzerNews"
+        "Fed-Driven Copper Selloff Leaves Mines Holding Pricing Power Over Smelters - Crux Investor",
+        "META_TITLE_QUOTE - Yahoo Finance",
+        "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com"
       ]
     },
     {
       "category": "니켈",
       "headlines": [
+        "LME base metals mostly decline week on week; aluminium leads losses amid Fed pressure - Fastmarkets",
         "LME widens action to calm squeezed aluminum market - Mining.com",
-        "Indonesia tames nickel output but fails to lift prices - The Jakarta Post",
-        "Indonesia Cuts Nickel Output, But Can It Finally Push Prices Higher? - CarbonCredits.com"
+        "Indonesia tames nickel output but fails to lift prices - The Jakarta Post"
       ]
     },
     {
@@ -4383,9 +4411,9 @@
     {
       "category": "환율",
       "headlines": [
+        "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg.com",
         "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg",
-        "Dollar Index Nears 21-Month High; USD/KRW Fluctuates Around 1,324 - BigGo Finance",
-        "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD - Bloomberg"
+        "Dollar Index Nears 21-Month High; USD/KRW Fluctuates Around 1,324 - BigGo Finance"
       ]
     },
     {
