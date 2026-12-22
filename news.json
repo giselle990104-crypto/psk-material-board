@@ -1,16 +1,72 @@
 {
-  "updatedAt": "2026-12-22T12:35+09:00",
+  "updatedAt": "2026-12-23T00:29+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
   "errors": [],
   "items": [
     {
+      "date": "2026-12-23",
+      "category": "알루미늄",
+      "title": "Aluminium Faces Tight Nearby Supply Despite Macro Weakness - kalkine.ca",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWG9MOEtBSkhKLUMxOTR0akJqTXZPajRBeDBjWExDUDU0dWlCM0ZiNVhWQVpYckV4ZmdUREhGT3Bad1RqNTBfemVBbzFGWGE2emJaNW1FNlRiR3VaelJhbXpRdVdubVlzUi1sRjMtdElkSmJGTDF3cDdtMkx6ZXlCZXZ5OXNYYXhualJmTGdGUll3NG9oVnRDeWYwMA?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "니켈",
+      "title": "Global nickel supply and demand improve, prices may recover in 2027 - Yieh Corp.",
+      "source": "Yieh Corp.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUE2NGVNczRQOXlzanA4RWZCaEp1ZlB2WXFSQ3RvT0xFSDZrU2xZSERPTWhwRGllN0J0YnhBVzRyeWhZbmFncVVIMDVPY2oyUVdyb0xjVmtoSFZ1Y2gtcW93NTBHQTQwSVdlMkhNM2tXbjBXTzRWUUtRTDhRSFFxVFBxZFRpbGVINHNVRUVCR1M2WTRsMjFISzdPVkItZDI5azgwVA?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "니켈",
+      "title": "[SMM Nickel Intermediate Product Daily Review] December 22 MHP, High-Grade Nickel Matte Nickel Prices Decline - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcS1pbi1vZjFGZXJpVzI4Qm1rXzhNLTZXVUd0QlVaTnVvOGw3M3dDVGhQd1JJTE5hZHdxbXpXNmpLdnJZT3F6MFd0RS1DOWRaeW11c0VJQkxhaXFiQU1Ycm9tbDU2WGxNNEE4RWFFTzQzcXBRRkZFclY2bDloMzcyVk5HVnBPNUEtQk9pMEN2ZGRjZ29Rc2hzUktUVVdVT0ZOSG9heUEtQ1hjYU5CQ1lYMjBwdVpsc3JOU01CRmZQSkdPSEd5ZjJ4bGJLRnFDU3JNWWJxc1JqYlZrenpEWTZ0c1lySFM4dnVueGY2WkxKUmlkSXViVmFyWmVxc1NaeERickZ3dGZPdmNqWFN0VlE?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "철강",
+      "title": "Nucor raises its hot-rolled coil price by $10/t again - GMK Center",
+      "source": "GMK Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQjJTWERjZ1ZtWUxKZk0yMnUxQlJTREZjcGlvVGpIeVA2NWMzaE5WbldwejVlYUR2bkUwWng4WXVhcU1Ybk1Ob2JWbTEtVTNvRlR0N1BISUZHNk1HRUtWLWhwSmF4VmFiUHVBeTFKRno2WWt3VmRkWkVDMk9aNklsU1ZRVUlYX3PSAYwBQVVfeXFMTk5QYUxicndJUUN6MGVhMlNmNjlzdF9Bd0xucnE2VVEyQy1CRG1vVEFWWjlCNGdOcll0WERZNmZtM0FCUWFwVnNCQUI4N3ZILThqU2ZCQ3hRbnU3MWJ0QllTbnI3Vk5xamlMcUlpUjFuY0xmaDRHQml2TE1Md2RlXzRNbV92X01qOVR5ZTY?oc=5"
+    },
+    {
       "date": "2026-12-22",
       "category": "플라스틱",
       "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
       "source": "ResourceWise",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "환율",
+      "title": "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDlzc3lHdHMxa0dfVEpVZkhGWGVsZDVSOWFMQ3ZucnpkcGwyNXRHdE9ReDFFc1dDVzNkLUdGdmR4Y1plSVZ3N0dqQk9KX3E5ZUlENlJETHYycG9ieW1TaC15UWg4cmNIVFRjU1ZudHJRXzE4LWhST2lEM3lMdnoyandZNmNxVk1QaU5xRjZwTFZUR0xXUm9uN0doZTJqWE1HQVFB?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "반도체",
+      "title": "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy? - Nasdaq",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjI2VlpCQU9xajFiTEFPRndvc0VnRVRHRVNuVnd5Z0ZxMXItQ3EtSDBCb0ZvU01HUm5tYm44TnRfWFZxX3NVUHMwbTY3WXhfY09TUW1RUkRPd1BrYkRibG5zd2M5c0doRHZRenV0RU85QV9TazV0ZGp5Q3c0MFBXWkp5TEFocWdoeGc1dURBNXRNU3FOd1owODBXcWUyWGF2S3lEUXNObDVYM1ZFOTBRNFBQWFR2aHNVRFE?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "반도체",
+      "title": "Semiconductor Market Forecast to Grow from $1.24 Trillion (2026) to $1.96 Trillion by 2032, Profiling TSMC, NVIDIA, Samsung Electronics & 33 Other Key Players - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblFOTUJiY2JkZUowMXFZZnNLTlFvdERYTm5OMmlKU1BDd0Z3azdyMWswTUFybjZmX2R0VTNwUF9OTnlMbGFfTW9OSkhlMGoxa1Jkamw4S2hKM3VfMk1fVTU4RGp1aXg2UlFMOWQ0b1M4RUlhN1dxanVEVk5Hdjg3bGxRR2NZSW40MU1EcVNn?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "반도체",
+      "title": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters - digitimes",
+      "source": "digitimes",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTklqMkNYZnd3dTRaZElnaG9EWFdQMURCY2RxMXFaSWNub2pURDRrSVJ4ejBnNk5pUUNEaklYdXRMVm85T1A0eUlIdzY2NmpqcjdFS1NlX08wNWJ0OURuQUs2dWxvZFNuR2ZyVzUxbFNKSFlWYTNoZkV5UC16ME03YnUzMW1BaDhLWWNBUlJaMWk5Zw?oc=5"
     },
     {
       "date": "2026-12-21",
@@ -81,6 +137,13 @@
       "title": "Steel contracts are settled, but the price peak is not - The Fabricator",
       "source": "The Fabricator",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjBZNXY1emt5RkY4eHE4RG9ieER6QnpNeHRzcWNMdFQ4YXNFMUNhd3RoenA3Tkg2VHJmTlRkZUFlNVJ1bXV2WnJReHRoQ0prUW5qVmNkdnVxTnZEaFV3eEpBRWlVTEpyWnZBSXRFbnhHWk1NRlJnRDFVV2xQVkI5TUlacGNndEdQN0praXo0elhSUFJKSUZEWkRDR1AybXVIV2V5QzFEVHZrMGNyUjBRVnN0QUZfVk1SX1E?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "환율",
+      "title": "ROBINHOOD/KRW Price: Convert Robinhood (robinhood.win) to Korean Won - Crypto.com",
+      "source": "Crypto.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MbjlIc3ZOWnhyZzZIUUs5REV3UTZabXJ4TExlYktVZHdkSGw0dXdtT2t1SVRRdVlFYVZQUGRoR1QxbVR3OVI5VXpEV19mZHJkX1habzhxS1c?oc=5"
     },
     {
       "date": "2026-12-19",
@@ -252,13 +315,6 @@
     },
     {
       "date": "2026-12-16",
-      "category": "니켈",
-      "title": "Nickel market collapse: How oversupply reshaped junior miners - Mining.com.au",
-      "source": "Mining.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUlhFYzI2Ym5UeEFueW9iMVNNTjdXRVN4cVdmeFExZ1hWcFczWndGLXQzS2ZLa29iM09oeDZ1d0M0MW41U3N0eXJOTWpRWkZRdU5jMWhzT0c?oc=5"
-    },
-    {
-      "date": "2026-12-16",
       "category": "알루미늄",
       "title": "Press Metal expects alumina supply coverage to reach 75% by 2027 - AL Circle",
       "source": "AL Circle",
@@ -270,6 +326,13 @@
       "title": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg.com",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEJzRVh3bDdrdGcyR0hyRU9JNldnSW9mYXdRNTVzNUFwTWxsTXdZR2E4UGxwMVJBOHppY05URVJkQW5vM3NoRnBLQmdzQVRWSllRSVdaWFRwUlFSUkpXdVZsaGpBYjdReEtWM043LThzSmJTSnc4c0tUYVJ1TkNqaFFEY3lEZTZqNnVqSjdxMjBkcXE4djJpZWhaWEFKT1NpT19OYTktVUMzSV95c3dr?oc=5"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "니켈",
+      "title": "Nickel market collapse: How oversupply reshaped junior miners - Mining.com.au",
+      "source": "Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUlhFYzI2Ym5UeEFueW9iMVNNTjdXRVN4cVdmeFExZ1hWcFczWndGLXQzS2ZLa29iM09oeDZ1d0M0MW41U3N0eXJOTWpRWkZRdU5jMWhzT0c?oc=5"
     },
     {
       "date": "2026-12-16",
@@ -4771,25 +4834,25 @@
     {
       "category": "니켈",
       "headlines": [
-        "Identifying volatility drivers across critical metals markets - CRU Group",
-        "Nickel’s New Era: Can Reduced Indonesian Supply Raise Prices? - Investing News Network",
-        "LME base metals mostly decline week on week; aluminium leads losses amid Fed pressure - Fastmarkets"
+        "Global nickel supply and demand improve, prices may recover in 2027 - Yieh Corp.",
+        "[SMM Nickel Intermediate Product Daily Review] December 22 MHP, High-Grade Nickel Matte Nickel Prices Decline - Shanghai Metals Market",
+        "Identifying volatility drivers across critical metals markets - CRU Group"
       ]
     },
     {
       "category": "알루미늄",
       "headlines": [
+        "Aluminium Faces Tight Nearby Supply Despite Macro Weakness - kalkine.ca",
         "Power squeeze threatens metals supply growth in 2027 - Mining.com",
-        "Reactive Analysis: Cybersecurity: The next supply shock lurking in global metals markets? - Fastmarkets",
-        "AL Circle Analysis: From 183Mt Guinea bauxite, $403/t alumina to 750kt Inola smelter, forces shape aluminium for 2027 - AL Circle"
+        "Reactive Analysis: Cybersecurity: The next supply shock lurking in global metals markets? - Fastmarkets"
       ]
     },
     {
       "category": "철강",
       "headlines": [
+        "Nucor raises its hot-rolled coil price by $10/t again - GMK Center",
         "[SMM Sheets & Plates Daily Review] HRC supply-demand imbalance persists, prices to consolidate in the short term - Shanghai Metals Market",
-        "U.S. Midwest Domestic Hot-Rolled Coil Steel (CRU) Index Futures - CME Group",
-        "Steel contracts are settled, but the price peak is not - The Fabricator"
+        "U.S. Midwest Domestic Hot-Rolled Coil Steel (CRU) Index Futures - CME Group"
       ]
     },
     {
@@ -4803,17 +4866,17 @@
     {
       "category": "환율",
       "headlines": [
+        "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
         "Korean won leads Asian currency gains as dollar firms ahead of US inflation data - PrimeXBT",
-        "Dollar Index Extends Rally to Sixth Straight Week as Won-Dollar Exchange Rate Tests 1,350 Resistance - BigGo Finance",
-        "Convert runes.fun to South korean won (RUNE to KRW) - BeInCrypto"
+        "Dollar Index Extends Rally to Sixth Straight Week as Won-Dollar Exchange Rate Tests 1,350 Resistance - BigGo Finance"
       ]
     },
     {
       "category": "반도체",
       "headlines": [
-        "From Transistor Scaling to System-Level Reinvention: IEDM 2026 Insights and the Future of the Semiconductor Industry - semivision",
-        "TSMC acquires land, starts off-site prep for Texas fab - Taipei Times",
-        "Two major semiconductor material manufacturers commit to manufacturing in India: Ashwini Vaishnaw - The Economic Times"
+        "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy? - Nasdaq",
+        "Semiconductor Market Forecast to Grow from $1.24 Trillion (2026) to $1.96 Trillion by 2032, Profiling TSMC, NVIDIA, Samsung Electronics & 33 Other Key Players - Yahoo! Finance Canada",
+        "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters - digitimes"
       ]
     }
   ],
