@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:57+09:00",
+  "updatedAt": "2026-12-25T00:20+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
@@ -42,10 +42,24 @@
     },
     {
       "date": "2026-12-23",
+      "category": "철강",
+      "title": "European hot-rolled coil market stable as trading activity fades before the holidays - EUROMETAL",
+      "source": "EUROMETAL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVh5R2FYaGNTUWw1Q1NrVG1iYnRyTDIzRlBKRkZsdkgzTFJPWGpUSkdhN3hlWlRxNkExaUJnemprdW44bnZrZ2VhVTFtM2IwOHlYRXhQNXBPYndXLWxtNXlvb01oVHdzT0hWa3lTTGU2SXVPYXpkWVkzTWk1bkNxMzhfdmNwRzdUODdmTmNrTWl6SjlwcWI1VHJNaDFVbWliQ0VhR3FUTGpFSFE?oc=5"
+    },
+    {
+      "date": "2026-12-23",
       "category": "반도체",
       "title": "China Weighs Rare Earth Export Restrictions in Response to US Semiconductor Legislation - Modern Diplomacy",
       "source": "Modern Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWWctZ2FsY2ptdndwNV9BX1pycWJHR0lmWXF3ZkdsSkYzQTA0SUM4bTlkZGVwVGdwYnhHbVhkT0piaS1aM0dmSm9IVlRCYnFmY0xkSC1fSHpMdFJ5YTBnV1dWZGliY0U4OHB1cFhZNjg4Yk5xRExmLVdhRm5uX19sQU55R2J4V1JxWUozcWViOEx0ZXNkUUdwXzg5QzhkeGIzSUpiaXNlWklmNTlRVkkxYXJaQmtWUEtTcU9xQzRsbC1zOENv?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "구리",
+      "title": "Copper climbs above US$12,000 as Chile orders major mine shutdown - Yahoo Finance Australia",
+      "source": "Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1idjR3bzY0QURPUmlIN0JkYUxaSEF4R3FGWG1MVEFFZ3lpSW9YRExqcEhvT1ZLMVdJVnlXOGctYnZuNHZNYlJnZ0kyQlhDd05uUFI0czBpSm8wdld3S0xIZ3lNTS1tMjNGNWh5WjFjSnpsbm5ieHpsaDIyV0YxQXc?oc=5"
     },
     {
       "date": "2026-12-22",
@@ -77,6 +91,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "알루미늄",
+      "title": "ABx Secures $1 Million Tasmania Loan for Hydrogen Fluoride Pilot Plant - ChemAnalyst",
+      "source": "ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdXpiLWxRWXgwLTgzclZFTXpkWjktQWtYOGwyZEZfaU9zWHBmQ1hvSnR4MmJwNTZKX05PNmFaeWdZTldaeGV2U1BEXzA3eUhsSUx6MVVCUEU1YXNpZG1BVmVmWHNjcTBFQVFVbS1mYUQ3c3lZUm9heFh1NktCdHJIeWhlblFJSW8zdVhWeWJ5ZVRWaU5EZ0M3V3ZjMF9QN0JvNmlSVlpfRlZ0a2M?oc=5"
+    },
+    {
+      "date": "2026-12-22",
       "category": "철강",
       "title": "Nucor raises its hot-rolled coil price by $10/t again - GMK Center",
       "source": "GMK Center",
@@ -88,13 +109,6 @@
       "title": "Santa’s Workshop Under Pressure: The Plastics Markets Behind Rising Toy Prices - ResourceWise",
       "source": "ResourceWise",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal9xY0ZqbGJyaDBTRFM2ckhBbEVzaDdkMWo5Sm5ZXzJTUFkzelRqSGlqaG9Ba0M5UDlSNWN2NVhVT0tmMjBTbmtnY1kzRUV5aFE4VFdqLWpod084SXJYU2x3QXM5b1BJbk9fNUVJNWdwMXNUSnJqTDRDTnZwWjRnNDI3VGNmMFBhV3Y3T3BjOEU0Rk0wSUtlUHVBSXk2ZmozdEJiU3BmRTNJNzFBMzc00gG_AUFVX3lxTE5iX0lMeVFiTXB4UmN3ZVpnX1lVeEVlTEw4aEhNX0ZZUVRuRUVZNUl5RWZpeXZQTVZ4SmtCQ2lwNHBXOXZiOUZqTy1IQUktbi1ZQjI5eFVDYWF6QXRISGU3bU9ZRkVnN0VpdkRvUGxBUXBfREdYaGt6T1BKSmFRMTl4bGNMQnd5SWZIZ0wtSnNDcFBrVVFrUDd6UFhqUzFiMmxOWFEwTGRWakNKc2lZVTZSa3BGdDNHWGFFMVQxT1g4?oc=5"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "환율",
-      "title": "Coinbase and Kakao Pay Explore Korean Won Stablecoins: Could KRW Challenge Dollar Dominance? - WEEX",
-      "source": "WEEX",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlhsY2ZvWm9pOGFQZm9qeF9YMVJtVVB6M2dhM2YySl9WX2IzdjJEMjVUYS1IbDJiLTlEUk9pd2c0dW42cGsyS2FPazRxZUlEN09JNVZjYnNtbllkMVpuWEN0TlBmbkJIaWpKMVBFVWw5Y2t6QW1uLWNoQlpsNGtBb0VmYXFZSXZIMDgzWkNFUFRzUGZET2w1N0Jn?oc=5"
     },
     {
       "date": "2026-12-22",
@@ -112,6 +126,13 @@
     },
     {
       "date": "2026-12-22",
+      "category": "환율",
+      "title": "Coinbase and Kakao Pay Explore Korean Won Stablecoins: Could KRW Challenge Dollar Dominance? - WEEX",
+      "source": "WEEX",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlhsY2ZvWm9pOGFQZm9qeF9YMVJtVVB6M2dhM2YySl9WX2IzdjJEMjVUYS1IbDJiLTlEUk9pd2c0dW42cGsyS2FPazRxZUlEN09JNVZjYnNtbllkMVpuWEN0TlBmbkJIaWpKMVBFVWw5Y2t6QW1uLWNoQlpsNGtBb0VmYXFZSXZIMDgzWkNFUFRzUGZET2w1N0Jn?oc=5"
+    },
+    {
+      "date": "2026-12-22",
       "category": "반도체",
       "title": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters - digitimes",
       "source": "digitimes",
@@ -123,13 +144,6 @@
       "title": "Semiconductor Market Forecast to Grow from $1.24 Trillion (2026) to $1.96 Trillion by 2032, Profiling TSMC, NVIDIA, Samsung Electronics & 33 Other Key Players - Yahoo! Finance Canada",
       "source": "Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblFOTUJiY2JkZUowMXFZZnNLTlFvdERYTm5OMmlKU1BDd0Z3azdyMWswTUFybjZmX2R0VTNwUF9OTnlMbGFfTW9OSkhlMGoxa1Jkamw4S2hKM3VfMk1fVTU4RGp1aXg2UlFMOWQ0b1M4RUlhN1dxanVEVk5Hdjg3bGxRR2NZSW40MU1EcVNn?oc=5"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "알루미늄",
-      "title": "ABx Secures $1 Million Tasmania Loan for Hydrogen Fluoride Pilot Plant - ChemAnalyst",
-      "source": "ChemAnalyst",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdXpiLWxRWXgwLTgzclZFTXpkWjktQWtYOGwyZEZfaU9zWHBmQ1hvSnR4MmJwNTZKX05PNmFaeWdZTldaeGV2U1BEXzA3eUhsSUx6MVVCUEU1YXNpZG1BVmVmWHNjcTBFQVFVbS1mYUQ3c3lZUm9heFh1NktCdHJIeWhlblFJSW8zdVhWeWJ5ZVRWaU5EZ0M3V3ZjMF9QN0JvNmlSVlpfRlZ0a2M?oc=5"
     },
     {
       "date": "2026-12-21",
@@ -161,17 +175,17 @@
     },
     {
       "date": "2026-12-20",
-      "category": "구리",
-      "title": "Tariff Expectations Trigger Copper Hoarding: 200,000 Tons Flooded Into US in July, Prices Stay Elevated - BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QSUk1WDBZcjg0Y0tTSF9iczhxOGJJdUJLTHRIMmc5djI4dkk1cUZTWEFYX1FMTnc4WHlxMjB5eGN6SnR3ZkVIQ3UxRzI4TXhqZ0ZaNVljSFlzdF9pQ2w1Yk16SHVQRl9jaXJNQ1cxOGhhWXNETlE?oc=5"
-    },
-    {
-      "date": "2026-12-20",
       "category": "알루미늄",
       "title": "Power squeeze threatens metals supply growth in 2027 - Mining.com",
       "source": "Mining.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNmVRWHhuYzBCaE9XQzZqUXM3bm5JdkpCMHNoZjI1clVnckc4dG84ZUdZY1F3SEoyc01lY1lJSTQ0SU1WRFcwazUzaHJQdEdWLVFfTkVGd0ZiVTJqSFlybmdjUWxmaXNOU2hNbVFGNjNMWXVqUU4zSjFYdkxXUDlnS0J3?oc=5"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "구리",
+      "title": "Tariff Expectations Trigger Copper Hoarding: 200,000 Tons Flooded Into US in July, Prices Stay Elevated - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QSUk1WDBZcjg0Y0tTSF9iczhxOGJJdUJLTHRIMmc5djI4dkk1cUZTWEFYX1FMTnc4WHlxMjB5eGN6SnR3ZkVIQ3UxRzI4TXhqZ0ZaNVljSFlzdF9pQ2w1Yk16SHVQRl9jaXJNQ1cxOGhhWXNETlE?oc=5"
     },
     {
       "date": "2026-12-19",
@@ -239,6 +253,20 @@
     {
       "date": "2026-12-18",
       "category": "구리",
+      "title": "Top 5 Copper News Stories of 2026 - Investing News Network",
+      "source": "Investing News Network",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEgxMjNDMlpXbUpWdE1IbHJya3cteTFqU2pTc1poek5ySHhGUjNwVzkzVEVWUjJRZUNra1M1UjM2eGVTM2dhdkpuTFBmMkZPNURlWTZrZDRGblkwR0xXWGxDQVY2S0hfbUNfRU40d2IycS1LeVQweXJ2UE1WVl9TWWNwaE5nYm5HZG01ZVVKMU9NemNGa0w0dW10Sklqbk1YMGxvMHU3d2dOOThBdlltZFBPZXI?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "반도체",
+      "title": "TSMC acquires land, starts off-site prep for Texas fab - Taipei Times",
+      "source": "Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dG9BZWFra2E5Wk5CMHVUOHFGbmVJUU5rRnhodWV6bU5zRjFPYXBhQ040My1FNXhFMWZfWDUxM3dfbjVJZ3ZucEJDTGowXzNsLWFaMTBHVFBZLWhIVzBzYmdnTW8zTWdHcnltM21pc2RKUkFkOVE?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "구리",
       "title": "Copper price surges back above $12,000 as short sellers retreat - Mining.com",
       "source": "Mining.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdaTl9RTGFXZnpkUHpiVmpjcEFnakFON3BQVHhLU1FsLUktemhrV1YyUE1FV0VkQ29laVZ0a296YXZycVdISk1DQml3TUVqWmVNM2hkSDRMU1I0RFFoLVRZZTlKLVk2ckVtSVhQZ0tmc3NLRlFRc2dibFYwY2pqaEQxVFpNcXJIeUU0LWp3?oc=5"
@@ -249,13 +277,6 @@
       "title": "India Aluminium Weekly Roundup: Hindalco-Rio Tinto JV to Add 375,000t Capacity; Vedanta Billet Line Starts; Bauxite Supply Crisis Deepens - ChemAnalyst",
       "source": "ChemAnalyst",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTW1PM0p3WXhEekllbHc2Wm5SbGRRQkFzckNHbmk2azY3dG1mMlRYeGZ0WGp0dXdXa0xkLV9VTTFGcVVaT3Fud1pBWUZMZllyQlhYYkRPbl9VR0U3OXpwalZ0RzhsQkltTGRtMll1RVNaY2ZzRkdRdnpCc295Tzl0M2p5MElocGRRMDAwTDhJdk5KZGtOZzA1VnAzWWZwQW1UOFJTb1VkaHJyZ3VLNmpTaA?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "반도체",
-      "title": "TSMC acquires land, starts off-site prep for Texas fab - Taipei Times",
-      "source": "Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dG9BZWFra2E5Wk5CMHVUOHFGbmVJUU5rRnhodWV6bU5zRjFPYXBhQ040My1FNXhFMWZfWDUxM3dfbjVJZ3ZucEJDTGowXzNsLWFaMTBHVFBZLWhIVzBzYmdnTW8zTWdHcnltM21pc2RKUkFkOVE?oc=5"
     },
     {
       "date": "2026-12-18",
@@ -270,13 +291,6 @@
       "title": "Two major semiconductor material manufacturers commit to manufacturing in India: Ashwini Vaishnaw - The Economic Times",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMmlOR1NTc2gzQy1Sb1Z5Z0djZFRER3FfbGVjQUlsSFZJai1Ed3RLaEtuX1pMa096TDdZTTJVZUhYSHZibmc0NUdVbXNIMzNpY0x5TW9PRGR1MGhjakhFQW1TWGhXanQ0MEpmMTdJREJHSEdGR1h6a05UYURYMl82cExBUkRjbVB3RmYxWV9CaUZpekM0T21SS0lMdXhHVlJqLUFYSDV4T2VjbmFzNkpGSDhBLUswQmY2YkcwYU03c1hZVTVZM2NFb0xuN0dQdWpjNHFTYlBUZjNhT0gyOXNsUElLd3hQd1U1dHk3RTJVNm9FVDQwendEUlRzU0tObG02NDZfVE1hOFDSAY4CQVVfeXFMTnQ0YTQ2RTRsM193YUFYcmt2T2dfb21PTkJtSzlnY3YyNUxPN2Rld3NtWHYxTm5RZnVYeEZCR1ZWcWIzbGhGUHRWT19PMWJDa3RyQlpTQ2djekFnT2dpalZTU1pkRE1oeFYwYUtoY0hHTFROUE80cWh3Wk42b3JlRFNCYklNRWhHTkJRemtUTWo3NDJlOEhOVnp1LWx2OVhfbHo2XzVjUnJCUEZ2OGl0UFVyM2V5RzMtc2dkU2JRYlh6RmZ6TTF3dUtFaEhlR1dTTDZMb2MxcV83Q2hKSHp5eG82eXRUcXVSUEF6eWRyWEFJQXJhVXRqLWItZTE1ckczSWlMcERBQ3ZDQTZWa1Vn?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "구리",
-      "title": "Top 5 Copper News Stories of 2026 - Investing News Network",
-      "source": "Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEgxMjNDMlpXbUpWdE1IbHJya3cteTFqU2pTc1poek5ySHhGUjNwVzkzVEVWUjJRZUNra1M1UjM2eGVTM2dhdkpuTFBmMkZPNURlWTZrZDRGblkwR0xXWGxDQVY2S0hfbUNfRU40d2IycS1LeVQweXJ2UE1WVl9TWWNwaE5nYm5HZG01ZVVKMU9NemNGa0w0dW10Sklqbk1YMGxvMHU3d2dOOThBdlltZFBPZXI?oc=5"
     },
     {
       "date": "2026-12-18",
@@ -4910,9 +4924,9 @@
     {
       "category": "구리",
       "headlines": [
+        "Copper climbs above US$12,000 as Chile orders major mine shutdown - Yahoo Finance Australia",
         "Copper Prices Today | Current Live Spot Price of Copper Per Pound - SD Bullion",
-        "Copper prices rise above USD 12,000 amid supply concerns in Chile - Evertiq",
-        "Tariff Expectations Trigger Copper Hoarding: 200,000 Tons Flooded Into US in July, Prices Stay Elevated - BigGo Finance"
+        "Copper prices rise above USD 12,000 amid supply concerns in Chile - Evertiq"
       ]
     },
     {
@@ -4935,8 +4949,8 @@
       "category": "철강",
       "headlines": [
         "NUE vs. CMC: Which Steel Stock Deserves a Spot in Your Portfolio? - TradingView",
-        "Nucor raises its hot-rolled coil price by $10/t again - GMK Center",
-        "[SMM Sheets & Plates Daily Review] HRC supply-demand imbalance persists, prices to consolidate in the short term - Shanghai Metals Market"
+        "European hot-rolled coil market stable as trading activity fades before the holidays - EUROMETAL",
+        "Nucor raises its hot-rolled coil price by $10/t again - GMK Center"
       ]
     },
     {
@@ -4951,8 +4965,8 @@
       "category": "환율",
       "headlines": [
         "Convert Energy Fuels Inc. xStock to South korean won (UUUUX to KRW) - BeInCrypto",
-        "Coinbase and Kakao Pay Explore Korean Won Stablecoins: Could KRW Challenge Dollar Dominance? - WEEX",
-        "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet"
+        "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
+        "Coinbase and Kakao Pay Explore Korean Won Stablecoins: Could KRW Challenge Dollar Dominance? - WEEX"
       ]
     },
     {
