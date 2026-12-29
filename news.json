@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:28+09:00",
+  "updatedAt": "2026-12-30T01:09+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
@@ -7,10 +7,24 @@
   "items": [
     {
       "date": "2026-12-29",
+      "category": "구리",
+      "title": "Copper Price Likely To Rise As A Fresh Outage Trims Supply - Forbes",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnpaZEZmOXJaZ3ZhTmMxejhkUjRGcmxlOC0telNSbVBOUUJmTkphdmhCa25hQnNpOFFLOFI2Uk1CcHNrSWNhQWtPSmdVdGQ3NUhSZkFuMTdFeW1vZFhuckRuWjYzZTBpeVhjTURwNFNKMEp5aF8wM1VQVDZfOXJOQzRMX3VyOUtzSG1OTlVFZDRrUUQ0bGJvX1JZdzI0YS1JUFBRTktxOFNGcl9oSkZMdWtn?oc=5"
+    },
+    {
+      "date": "2026-12-29",
       "category": "니켈",
-      "title": "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say - Mining.com",
+      "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms - Mining.com",
       "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHVaeE00WGg3UTNGejNvUk5TdUt4T3dXcldpSGc1STAtUHp5c2NWelVwTHRoMjZ4dFFuSXNmZDNQVDRfcE4yTFYwcUtKWmtqdWU0Q3ViekhaX2p1eXlEV3JlMUNYeG1OeTI5cTFEdDE5SlJIazBUOHBBdUdZV0V5SFkyN0wxcFpScHI4S0d1cjFxMTZXT1VpS1FLNzYwWmlpOGVxNUhZZXdBVzBQUDRwcGhoRQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejVPazJZRGVNTndDcXdxaTdWTEVkY3paYURJQ3hEdkdkTTlkT0IzMUV4bW9oajdoRmlETGtWLTA5a1N5SHlZOHZXa0VvQWd3c19XQ0RPWDVkYmtYdkdiV3VOejZncVdmdXdTUlJxeEZuVC1OaFZfdUpYTnU4UWsxUG5QLWV5dWhqRTBmazd3WldfdlVzZXc?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "니켈",
+      "title": "[SMM Analysis] Tin After a 30% Slide: Wa State Lags, Indonesia Wavers, AI Premium Fades. What's Next in 2027? - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZkQ3TE51LWFjT1QtQ25HemdpbnZNSzlEcHRZOTM1dzFrNUNKVmItRVRGYnFKR1pXVVE4dEc1OHM0QzBXM01PTWVueHlBck1OSnNCVm5qYU4ycVM5X245ejJGTTdYaUtseHlJMC15WlVHOE5WWEpJc0FYVzlLR2dlYW5uWTVfQ3FoTjhVcjM1bGpLdDVVaUdkRElFWVBTWjQtb2dfV05FODNlbmNBbjFsNURwNWRVSWw5WjNVR3lDUHllZVozYVg4cGkyNmY3bTRKVmJIZWo5THM4aloyMlBnSzVUM3pYV1VtZnhsNngxTllUUnMzSHowOWFKUm9FXzJZeGoxWTNn?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -28,10 +42,38 @@
     },
     {
       "date": "2026-12-29",
+      "category": "철강",
+      "title": "Nucor raises its hot-rolled coil price for the 23rd consecutive week - GMK Center",
+      "source": "GMK Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa0tOVlBJWkU3bkl1OXhJVjJERloyVzZzaXNaSllqQzFVdGU2UWhHUnhiN1lhZWVmak1YODdLQU5lMXBGY2xJVnZDc00zSEZueFhkUlE5V29vSDJSbElyX2JNSEhVbEVqUXdwV1o2djF2RFYyY1JjZlBHcHJZOHpHWENHZ05HNHlqdzV0dGhYQndSQVZ1MERwb2dVWl_SAaIBQVVfeXFMTUVTT1I3Z1VKLWhJdkpCUWlBTWkzanBNY3M0NnFzNzZYanIzMmdFOUxoR2VkcGFic2U3Yzg0XzFPLWkwZ3FjZGZPdGNaS0JsRUh5Y3VEYXMwNzY5V0ZaUkFaOFFzNnFzZVh0XzZiQ1pac1l5ZllpYlh0Q2ZlWUdYZFU4aGxDTVg4Y3owUnFUR3gteTlQekN3MkZvZVhUYXB2SFFR?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "환율",
+      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WOWK 13 News",
+      "source": "WOWK 13 News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWklMUTB6Zmw5elJzcmJ1N1FOaHRMakpFZDN1cU8wVG5QN3ZRamNreGdxSU5aSzVhdnhDRjlrazA5X3dhNVpUUXlhdWRmS3pqTHNXUVd0eFBxYWpsY0xnWndfVXFhZllUMXpYSzJnbzFaYjM2cGxhT1dHcEhmTEIwWk41VWdmR3dMaUFMeVBFeUx0ZXlWZkdpd2JkUXl0OFVKVDRsb3lMZ3ZRMklrZ0xDTE96T3hxNWNlNWFDU2lyZ3NqNVFMWnRj0gHMAUFVX3lxTE8taWtKN1B6MzhRVWt0MXNqbEZZcnVqaUU1dUlFOG5CMTBXeDFqM1UzQ3VkYVczMzdKUmZDckdzYXlxTzdMOXVHdV9GcnBQVThCQloydVRYX0hjalEtY3NDRld1QXg3ZENBb0JPNlhjSV83MzVYdDBVX0JFaUZVMy00THdUYzUwYXNuSFEzU0VWalVoaGd3M3JpNVRNd2M2alJTUWhtaEJSZGJaaUJEUFhKZXNZYUFVcm90RDlrTUJaNW9pZnIxT0Z3ZTV6dw?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "반도체",
+      "title": "Changwon Gijeon buys Korea's LTC for $150M to build chip supply chain - Dealroom",
+      "source": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWhQNVhYdWtOeVhtMXNfUU9CTHhGZGJKNW5RSkNrLWZsMEstcDhtMnkzWXVXX2dDQ0hFNDZWRGJLb0RMVXBzNG1kSXU4OTRhRENoVEJEY2ExS2JVVnlNQktGcGl1ZjlHT1pzZ0tVbml4VlQ0TExac3NEa0lWZG1YNGp4N3NJWm15Qkp3My15dnpqZmlPRnJhNDZ1ck10QXZTSVlpRQ?oc=5"
+    },
+    {
+      "date": "2026-12-29",
       "category": "반도체",
       "title": "China’s Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St.",
       "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnpIbnE1U01iVWNrVTU5UGZfc3JyNGtIQjgwQmI1bi1yWE9ZOGZQSDN1SUxXbDZIU2JVc3ZrZFo1SGl1MTdFSGFqT21XSGVHZEItcHRzcHlsUm1MZTNtZ0ZmVFJoMVJoOE5SYnZ3SEtOdXA3d2QtTmhpcjJrTklwMUNTWHhtREZDd2cxMFMxaVh3bjNsSm1lOV9xcw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUs0ZVVPbld0aGtnMmxoUGZMU2JNalhkRHpfWjBFb1FBUTFHOW43UlpSUDdGMVhXNnhkaUtWdXZ3Nm4xNDQ3Uzc3b1BUYkFzQ2Fib3FydkM5aUNvelVOVTF6bEloR2JkMTNuYm5wbFpsTGNGd2d4RDVUSXRDN1FWVkJObndSN3IyMHBPT0NwMVVCQXhLeGh3RnpmOVBGZnhycVRJRHNzbkNGYklVQ3F6X05Jcl9wNF93akM5U1pvM1I3QzZ0b0RkTXZ3?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "니켈",
+      "title": "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHVaeE00WGg3UTNGejNvUk5TdUt4T3dXcldpSGc1STAtUHp5c2NWelVwTHRoMjZ4dFFuSXNmZDNQVDRfcE4yTFYwcUtKWmtqdWU0Q3ViekhaX2p1eXlEV3JlMUNYeG1OeTI5cTFEdDE5SlJIazBUOHBBdUdZV0V5SFkyN0wxcFpScHI4S0d1cjFxMTZXT1VpS1FLNzYwWmlpOGVxNUhZZXdBVzBQUDRwcGhoRQ?oc=5"
     },
     {
       "date": "2026-12-28",
@@ -99,16 +141,9 @@
     {
       "date": "2026-12-25",
       "category": "구리",
-      "title": "Los Bronces Mine Ordered to Continue Production Halt \"Supporting\" Copper Prices: What Is the Actual Impact? [SMM Commentary] - Shanghai Metals Market",
-      "source": "Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVBaWkthRjVsZE9ubHE5SmRtbC1wUVB4SlR0Y2tCc29sNHFCS21CQVYybWpmQ0c0X2JwelctREZRTnNFSFNqdmFfUUdFVzN6b1QwYjRicWM3LVdwVUVEUS1CVzg3b0xLOEVZV3hCUmZJVTdXZEsxY0toWF9FR0hkamk0d2VSOFBDUVVDa2NBNHBVT3d6VEhWbGlUTS1oVVlpN1JRSmw3TW0wS053Q1RwMzFJckd6VkR1SmV6c2VVSVU5Q19ZeTJNV3pqWEtCYmVwVWFWNVI0QjRVQ1JUUkQ4XzBpenI5YVRyM2tnOWVTdl9CblNjazNTSmZsT09MUi01enBrUGl2c2xlRFJabzFSQm9HakJjdENGYTY3UDNR?oc=5"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "니켈",
-      "title": "[Nickel Ore Weekly Review] Philippine rainy season shipments fall to low levels, expectations of tightening Indonesian quotas heat up, nickel ore prices remain stable amid weak demand - Shanghai Metals Market",
-      "source": "Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNU1ieHlCdHpPTFdiNkViN1luRFdSZVM3YlhjcUlUYk5CRWNnM2VCa2ZQZUtLbm9xbkg2ZDVoVHZ5X3VjUXRhTDc5bnBfbHRIWHd6ZjdJTE5RVWs4TkNWV2dzSEZzWkRsR1p1Q3hmM2RQbHhqN2p2aXkwVkpUc2VqRnhZdTkwdTlWMTJ4OHU1anNZMTVlcjJHMy0wOFZpX2pmMDYteVdLWEw2NjNldmxEbXV4clpWXzNxcEItc3NLNTJrV3NpYWZ2LXZuTVRZanhyMXNkRkFXMG5PN3huNTBLdzBVdkFONVp2YUp6N05NZU9SVVRxaVY2ODdQcEVMbWJueFV3QTA0WjRvM1pfYURWX1MxWUZmcjNGcDdaNXY1T1FuSEdtTFlDQ0NqZTVZa01FTVBYRFZQbjVTN0Z2QmhjUUsyNHVqX294S0ptMGN1bWFHTGxKcWNaMk9mS3BXQWt3Sk00SHQ2NHNDa3RJOGtJ?oc=5"
+      "title": "LME further cuts aluminum backwardation cap in response to squeeze - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFVQOHNqUzlJdWFtOWE1X3g5S0tjWE9lMEZqNEdZOGNDdkxWbGxtYlFpVFR5aWM2U3RVbVdTNTgxa2poek1YczBBX3Y0UjV0UGd1SllvMWduSHBxYld3RUlHaHlkWTZseTFubDF3R1htZFhVd1lLUnVjRVJSRU50LTJPaTJTTFhDTm9FZWVILThldEViNTdfMmRn?oc=5"
     },
     {
       "date": "2026-12-25",
@@ -123,6 +158,20 @@
       "title": "U.S. Midwest Domestic Hot-Rolled Coil Steel (CRU) Index Futures - CME Group",
       "source": "CME Group",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FVk5fYXVMckkyX1ZlU0FTMUpXUDc5VUFoMGdhN0tyVUk1LWhSMjJZT2doT1Ixd2JNTUhhby1DcXpZandlZHBhSjdaNkw5NHd1N29FRENqa3JlcndtZVFFTFBNc3RVNkhI?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "구리",
+      "title": "Los Bronces Mine Ordered to Continue Production Halt \"Supporting\" Copper Prices: What Is the Actual Impact? [SMM Commentary] - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVBaWkthRjVsZE9ubHE5SmRtbC1wUVB4SlR0Y2tCc29sNHFCS21CQVYybWpmQ0c0X2JwelctREZRTnNFSFNqdmFfUUdFVzN6b1QwYjRicWM3LVdwVUVEUS1CVzg3b0xLOEVZV3hCUmZJVTdXZEsxY0toWF9FR0hkamk0d2VSOFBDUVVDa2NBNHBVT3d6VEhWbGlUTS1oVVlpN1JRSmw3TW0wS053Q1RwMzFJckd6VkR1SmV6c2VVSVU5Q19ZeTJNV3pqWEtCYmVwVWFWNVI0QjRVQ1JUUkQ4XzBpenI5YVRyM2tnOWVTdl9CblNjazNTSmZsT09MUi01enBrUGl2c2xlRFJabzFSQm9HakJjdENGYTY3UDNR?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "니켈",
+      "title": "[Nickel Ore Weekly Review] Philippine rainy season shipments fall to low levels, expectations of tightening Indonesian quotas heat up, nickel ore prices remain stable amid weak demand - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNU1ieHlCdHpPTFdiNkViN1luRFdSZVM3YlhjcUlUYk5CRWNnM2VCa2ZQZUtLbm9xbkg2ZDVoVHZ5X3VjUXRhTDc5bnBfbHRIWHd6ZjdJTE5RVWs4TkNWV2dzSEZzWkRsR1p1Q3hmM2RQbHhqN2p2aXkwVkpUc2VqRnhZdTkwdTlWMTJ4OHU1anNZMTVlcjJHMy0wOFZpX2pmMDYteVdLWEw2NjNldmxEbXV4clpWXzNxcEItc3NLNTJrV3NpYWZ2LXZuTVRZanhyMXNkRkFXMG5PN3huNTBLdzBVdkFONVp2YUp6N05NZU9SVVRxaVY2ODdQcEVMbWJueFV3QTA0WjRvM1pfYURWX1MxWUZmcjNGcDdaNXY1T1FuSEdtTFlDQ0NqZTVZa01FTVBYRFZQbjVTN0Z2QmhjUUsyNHVqX294S0ptMGN1bWFHTGxKcWNaMk9mS3BXQWt3Sk00SHQ2NHNDa3RJOGtJ?oc=5"
     },
     {
       "date": "2026-12-25",
@@ -158,13 +207,6 @@
       "title": "Convert 500 DANKDOGEAI to KRW — DankDoge AI Agent to South Korean Won Converter - CoinCodex",
       "source": "CoinCodex",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKdERocHVLOVZNX3NtUmJ4V1RpWS1hX1RWV21pUnpmclNfejNpT1JvNFZtSWxmbmZWQ2ZkWmJzUWdDUDQ4WFVBdVlHdXhJb21ualVBQmlxVUN1UjhNWElyQlA4bTg3UGdUM3lxZ2ZtbEI?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "니켈",
-      "title": "LME aluminium price drops to $2,770/t as Asian Ref Price slips 2.16% on Dec 23 - AL Circle",
-      "source": "AL Circle",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa25IcTE5Z3V2WXpQRWE4TTMtamFlcllCX09ZQUJ1RzJRem1Va01FRW12YWJadmRNbmxmdmV1V1JaczMwNjhBcGMzUmxMX1RnQWRLYXRaSGdnLUJVa0ZXYjUyd0xTT216bnVvRUNHUHd3eHRTWHI3RnV4NXdOM2lpMk9Qb2JBSXcxMlA4cklxVWpzT3F1X3dOMEd5MVVFNXpNRlNuRjhtQnNqdUVOVlVlMVRFWQ?oc=5"
     },
     {
       "date": "2026-12-24",
@@ -210,6 +252,13 @@
     },
     {
       "date": "2026-12-24",
+      "category": "니켈",
+      "title": "LME aluminium price drops to $2,770/t as Asian Ref Price slips 2.16% on Dec 23 - AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa25IcTE5Z3V2WXpQRWE4TTMtamFlcllCX09ZQUJ1RzJRem1Va01FRW12YWJadmRNbmxmdmV1V1JaczMwNjhBcGMzUmxMX1RnQWRLYXRaSGdnLUJVa0ZXYjUyd0xTT216bnVvRUNHUHd3eHRTWHI3RnV4NXdOM2lpMk9Qb2JBSXcxMlA4cklxVWpzT3F1X3dOMEd5MVVFNXpNRlNuRjhtQnNqdUVOVlVlMVRFWQ?oc=5"
+    },
+    {
+      "date": "2026-12-24",
       "category": "반도체",
       "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
       "source": "Reuters",
@@ -232,16 +281,30 @@
     {
       "date": "2026-12-23",
       "category": "니켈",
-      "title": "Squeeze threatens LME aluminum benchmark status, sources say - Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUQ1eDZibHJxQUkwQnRfWXlqdzJ4TU9oX2hmdkdhM0tSYW9hN3BSMnhOOGhOcTV1QzJfUDRDaEhDQTEtU2Z3ZmhKSnNhWGlkYTAzNkF4OUdLOGp5VnhJd0s0bFlaYjNBRWtzWnpNblRBV3ZVTVVKVDdSMm11b0lBendxbHcwUHRtVlBpYm1rSHk?oc=5"
+      "title": "Aluminium squeeze threatens LME benchmark status - Mining.com.au",
+      "source": "Mining.com.au",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sS3MzVHZpRkNZRGtFNEg5NVNvOFpXdlUzc2ttN2RQV241UWxBa2cwY001TlZlZmxrTmhpYVh3S3V4QWJRMkd1ckR3WnQ2Q0ozbEZqQ3drZ2dxdkFubGhOUUZ6QlFNZlE0WVp5YmV3dnVzOTNIYWh4OXcwbw?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "알루미늄",
+      "title": "US Midwest premium falls to $0.86/lb despite 50% aluminium tariff - AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnhkYmpwb1Y4ekp6QjY5RllKYTdlU0psUHdaaHJoQmpqMDlVWHcyOEdiV1lHUnNLSDlKVDVxVEVMYzdhd1B3MVJDaFlnUGlmX19HRFY3V3dQaGcycFVDSWY4N3puQmZPbkpVcy1jb3c3Ylg5MmpqMDFBT3BjcS1ZUExCaG5lOVZ3d3JFRTB5ZEpjOC1BemxRZHM1ZWs5a2VKdnc?oc=5"
     },
     {
       "date": "2026-12-23",
       "category": "철강",
-      "title": "NUE vs. CMC: Which Steel Stock Deserves a Spot in Your Portfolio? - Nasdaq",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONjk4Sy1zRVJmVEFwVXZIUDZkUlVaeUpHZkh2VFh3SDI1UjZPTVJ6NTc2TjVuZE1rSnpJbkxwU3FqWThUU3NxemlENGw4bVFPOU9pRDBoU0lLU25tdGpJdFVCTTdXenU0ZjJyYnFuSVBWOFltZzNDczNIQ0RGMjFUTWpuUUtNanBxY1hReGo5dmI5OGc?oc=5"
+      "title": "European hot-rolled coil market stable as trading activity fades before the holidays - EUROMETAL",
+      "source": "EUROMETAL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVh5R2FYaGNTUWw1Q1NrVG1iYnRyTDIzRlBKRkZsdkgzTFJPWGpUSkdhN3hlWlRxNkExaUJnemprdW44bnZrZ2VhVTFtM2IwOHlYRXhQNXBPYndXLWxtNXlvb01oVHdzT0hWa3lTTGU2SXVPYXpkWVkzTWk1bkNxMzhfdmNwRzdUODdmTmNrTWl6SjlwcWI1VHJNaDFVbWliQ0VhR3FUTGpFSFE?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "철강",
+      "title": "NUE vs. CMC: Which Steel Stock Deserves a Spot in Your Portfolio? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmxlVFhhendwNmdyZFJnOGZ3QmtlQjlZeWRzdXM4RUJFRDJFZlBJNF9CXzliX1NHaDhTX2lPc0NPaWpqczJBQkVHTmVxYkZpelJveVJOcG80ZjkzZE1ZWmlkTVk5emdOcjhacjdhYVdmMWE1YV9XVzB2U0NnLVNycGxUU09RZzYxaklTT19ZYnM?oc=5"
     },
     {
       "date": "2026-12-23",
@@ -259,6 +322,20 @@
     },
     {
       "date": "2026-12-23",
+      "category": "니켈",
+      "title": "Squeeze threatens LME aluminum benchmark status, sources say - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUQ1eDZibHJxQUkwQnRfWXlqdzJ4TU9oX2hmdkdhM0tSYW9hN3BSMnhOOGhOcTV1QzJfUDRDaEhDQTEtU2Z3ZmhKSnNhWGlkYTAzNkF4OUdLOGp5VnhJd0s0bFlaYjNBRWtzWnpNblRBV3ZVTVVKVDdSMm11b0lBendxbHcwUHRtVlBpYm1rSHk?oc=5"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "철강",
+      "title": "NUE vs. CMC: Which Steel Stock Deserves a Spot in Your Portfolio? - Nasdaq",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONjk4Sy1zRVJmVEFwVXZIUDZkUlVaeUpHZkh2VFh3SDI1UjZPTVJ6NTc2TjVuZE1rSnpJbkxwU3FqWThUU3NxemlENGw4bVFPOU9pRDBoU0lLU25tdGpJdFVCTTdXenU0ZjJyYnFuSVBWOFltZzNDczNIQ0RGMjFUTWpuUUtNanBxY1hReGo5dmI5OGc?oc=5"
+    },
+    {
+      "date": "2026-12-23",
       "category": "철강",
       "title": "NUE vs. CMC: Which Steel Stock Deserves a Spot in Your Portfolio? - TradingView",
       "source": "TradingView",
@@ -266,24 +343,10 @@
     },
     {
       "date": "2026-12-23",
-      "category": "철강",
-      "title": "European hot-rolled coil market stable as trading activity fades before the holidays - EUROMETAL",
-      "source": "EUROMETAL",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVh5R2FYaGNTUWw1Q1NrVG1iYnRyTDIzRlBKRkZsdkgzTFJPWGpUSkdhN3hlWlRxNkExaUJnemprdW44bnZrZ2VhVTFtM2IwOHlYRXhQNXBPYndXLWxtNXlvb01oVHdzT0hWa3lTTGU2SXVPYXpkWVkzTWk1bkNxMzhfdmNwRzdUODdmTmNrTWl6SjlwcWI1VHJNaDFVbWliQ0VhR3FUTGpFSFE?oc=5"
-    },
-    {
-      "date": "2026-12-23",
       "category": "알루미늄",
       "title": "Aluminium Faces Tight Nearby Supply Despite Macro Weakness - kalkine.ca",
       "source": "kalkine.ca",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWG9MOEtBSkhKLUMxOTR0akJqTXZPajRBeDBjWExDUDU0dWlCM0ZiNVhWQVpYckV4ZmdUREhGT3Bad1RqNTBfemVBbzFGWGE2emJaNW1FNlRiR3VaelJhbXpRdVdubVlzUi1sRjMtdElkSmJGTDF3cDdtMkx6ZXlCZXZ5OXNYYXhualJmTGdGUll3NG9oVnRDeWYwMA?oc=5"
-    },
-    {
-      "date": "2026-12-23",
-      "category": "철강",
-      "title": "NUE vs. CMC: Which Steel Stock Deserves a Spot in Your Portfolio? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmxlVFhhendwNmdyZFJnOGZ3QmtlQjlZeWRzdXM4RUJFRDJFZlBJNF9CXzliX1NHaDhTX2lPc0NPaWpqczJBQkVHTmVxYkZpelJveVJOcG80ZjkzZE1ZWmlkTVk5emdOcjhacjdhYVdmMWE1YV9XVzB2U0NnLVNycGxUU09RZzYxaklTT19ZYnM?oc=5"
     },
     {
       "date": "2026-12-23",
@@ -5190,17 +5253,17 @@
     {
       "category": "구리",
       "headlines": [
+        "Copper Price Likely To Rise As A Fresh Outage Trims Supply - Forbes",
         "Copper Price Forecast: Supply Tightens Amid US Tariff Uncertainty - FXEmpire",
-        "Copper faces a $332 billion mining investment gap even as prices slide - CNBC",
-        "Copper Prices Fall to One-Year Low, but Miners Keep Spending: Global Copper Gap Requires $332 Billion in Investment by 2050 - BigGo Finance"
+        "Copper faces a $332 billion mining investment gap even as prices slide - CNBC"
       ]
     },
     {
       "category": "니켈",
       "headlines": [
-        "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say - Mining.com",
-        "[Nickel Ore Weekly Review] Philippine rainy season shipments fall to low levels, expectations of tightening Indonesian quotas heat up, nickel ore prices remain stable amid weak demand - Shanghai Metals Market",
-        "LME aluminium drops more than 11% in 2026 as rising inventories add to market pressure - Frontier Africa Reports"
+        "Aluminum price hits 18-month low as squeeze fades, surplus looms - Mining.com",
+        "[SMM Analysis] Tin After a 30% Slide: Wa State Lags, Indonesia Wavers, AI Premium Fades. What's Next in 2027? - Shanghai Metals Market",
+        "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say - Mining.com"
       ]
     },
     {
@@ -5214,9 +5277,9 @@
     {
       "category": "철강",
       "headlines": [
+        "Nucor raises its hot-rolled coil price for the 23rd consecutive week - GMK Center",
         "U.S. Steel Prices Hit Four-Year High—Up 52% in a Year on Trump Tariffs - BigGo Finance",
-        "U.S. Midwest Domestic Hot-Rolled Coil Steel (CRU) Index Futures - CME Group",
-        "China's car sales slump weighs on CRC steel markets despite strong exports - S&P Global"
+        "U.S. Midwest Domestic Hot-Rolled Coil Steel (CRU) Index Futures - CME Group"
       ]
     },
     {
@@ -5230,17 +5293,17 @@
     {
       "category": "환율",
       "headlines": [
+        "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WOWK 13 News",
         "US futures slip following strikes on Cuba as investors move assets to safe havens - KWKT - FOX 44",
-        "Convert 1,000 USDT/USD to KRW — US Dollar to South Korean Won Converter - CoinCodex",
-        "EUR/USD - CME Group"
+        "Convert 1,000 USDT/USD to KRW — US Dollar to South Korean Won Converter - CoinCodex"
       ]
     },
     {
       "category": "반도체",
       "headlines": [
+        "Changwon Gijeon buys Korea's LTC for $150M to build chip supply chain - Dealroom",
         "China’s Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St.",
-        "10 BEST Semiconductor Equipment Supplier Rankings for 2023 - TechInsights",
-        "SEMI backs Samsung and TSMC’s $119 billion US chip expansion ... - eeNews Europe"
+        "10 BEST Semiconductor Equipment Supplier Rankings for 2023 - TechInsights"
       ]
     }
   ],
