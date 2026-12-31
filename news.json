@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-12-31T12:11+09:00",
+  "updatedAt": "2027-01-01T00:55+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
   "errors": [],
   "items": [
+    {
+      "date": "2026-12-31",
+      "category": "구리",
+      "title": "Trump hits refined copper imports with 15% tariff - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "구리",
+      "title": "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛",
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkt5MWp0VFF1MDNnVnRTdS1YSDg0ZU56aVh0cDJEOFZSSG5QY0o4cFJ4VTJPUTVaZWh0TGxJNHJkbnh0V2ZxY3ZTdVd6aFJzV2tHeDRCUWNmaGFJelBDMnVKSkltV0xKSGhiZEpfTGpjYWxXTUFpTTd6dzluaU5MSHNldWRySFl4UFNtQVlkWXh1M0RDS1pnZDVLNjZiQ2dDcEhJ?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "구리",
+      "title": "US copper tariffs deepen global supply divide - ING THINK Economic and financial analysis | ING THINK",
+      "source": "ING THINK Economic and financial analysis | ING THINK",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdjFqT01Ga0stQXd6a24taWtVd09pLUhMRk1vWjk2WlpmV1BkaVREZVJzdG5GZ0xCZmlZcWZXZmZ4SllQNFVEM1dIVG1GamNqWUpvdjh6bUxhOXIwZm5nR050S1NBUnZuSTNMNEJ1SjBncXBlMWF2Z2FUNVBRUnhpR3c2NA?oc=5"
+    },
     {
       "date": "2026-12-31",
       "category": "니켈",
@@ -18,6 +39,34 @@
       "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "알루미늄",
+      "title": "Aluminum price carves out fresh lows after Middle East smelter returns - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VCelU3LUF1LUFKREdWaDhOY3pDRVFMclY3WVc0N3hsWnpfeDVWYUZ2OGVmbjV2bHFRbE1RTnJBRFFkT1Rlc215N2h3cDVhcEQwTW1VekpkbmFlaVhMZFhoajMwSDg3dEVEUC03YkxzZDJJTGFSTzI5N0g2Z2duUjhpdWJOT2lmczl0UmZKUlhzWG5OM3hjSlFBdWM4Yms?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "알루미늄",
+      "title": "Aluminum Hits 18-Month Low as Supply Glut Looms, Worst-Performing Base Metal of 2026 - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYVhsdDdjZ3BqTlpxNUdZbldEUDZoLXJkY2std3J0aXZRc0hDYndrTGNscHZudGdBWUhrQ01SN2tvYlBNb1NTaHJ4LXY5QWhPaWZ5bXprQmoxVndOVHVidGNKZ1k4SzJRc1BqNmExOWt4X250enc?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "철강",
+      "title": "The Steel Bottleneck: Why U.S. Solar Projects Face a Delivery-Certainty Test - pv magazine USA",
+      "source": "pv magazine USA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmJjVkRPRzY0N0RoMFJHamREN1BDankxLWNYYjJmUmZ5V3RVYzZIVFNobGZlU3ZmSWllZWJOeUlZZjlHTms3UWVRc3Q3Mzd2YmVFaTFqbm1sT1VzRTFGM2w5YkNqb0FaNVdpX2s4ampGOWZISXNiQXVJeWc4c1hyYURiRFFYV1dlRGgtSUE1U3psSlFES0pobUJwTmIzaWFONHdZeURhYWJsY1pPeW9mX2MyY0E?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "환율",
+      "title": "South Korean Won - Euro (KRW - EUR) Exchange Rate - Business Insider",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HaVZ4U2pVLW9SVS1SbnkwQXgyVl9wbENYR25NNDhxWUJqQjhydGNhbzg4S3lqYkZtY1JxUmp2OU14Mmdxak5aLWF3UHQzWHMtcnliaFhUMkk3Zkc0OXZELW9lQVhNUEs3ZVE?oc=5"
     },
     {
       "date": "2026-12-31",
@@ -36,9 +85,9 @@
     {
       "date": "2026-12-30",
       "category": "구리",
-      "title": "COMMENTARY: A year of thrills and spills leaves LME metals floored - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUERuSjM5dHdhNFdaV2ZlaE03NVZ1M0d5X3NOcG4yRkpFMmxvWk15MmRKeHdFVkFJRmJ2OUN4V0d0OUloVndXWGRKTmE2ZmMwRW10cnhKNy1MbE1jXzIyaFlxVVhCZnVtQUVIdVpFbjdNMldjXzg0ZzYzNnlnd0ZlSmFZTGZlVXFNUnhHV3FhU1RXNjgtVGZQS3k1TV9ObGZKZEY5LXNKWVNIbzhSR3ZoUGFDbkM?oc=5"
+      "title": "Op-Ed: A year of thrills and spills leaves LME metals floored - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYlFjMUcxMllnT3IwUVZxTS1FWlBDbkpBeTc0dWU5T2V1WGNxVWE5V0NrUy05TDNDaFQ2NUpYeHJDZ3pPNFNHUzcxMGo0NnJYcm1fTWdtMVRHMDN1bUx3dUxGWnpjTndMZGJNSnRwb2NtdlJncHUweTBKOGpqNU1QMVkxb1RmZUN6QVJOamVjT0VFUQ?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -50,9 +99,9 @@
     {
       "date": "2026-12-30",
       "category": "알루미늄",
-      "title": "Yunnan Smelter Accident Shuts 350,000-Tonne Aluminum Line, But Bearish Fundamentals Cap Price Response - ChemAnalyst",
-      "source": "ChemAnalyst",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM3JFZ290alhyUTg0NWJuYWVFY25yamRMT1JlVUszN0FvaUREdjZDRERXaUhwUnlxeTBTZzI3VXZMWU1CeXpxdUR2OExaS29jM0NCbm1XRm91N0stckoyX1B6dkVTQXpJbVpubjUxeXZaWVdZcDdkNlAyMVJNbXVvRHBiai1ZNnU2OU5OYkdYUUtaa0ljMjFHMzJMMkZhLVEzTzBrbXFqT2J0dk5OTG85OHE1ckIxMUFtb051RDh4OWYzLVpxRXh5cDZUbURtYkx0UWZCWnc0Zw?oc=5"
+      "title": "Geopolitical premium peaked; supply recovery and macro pressure lowered aluminum prices. - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQVJSU2hZXy1vWHB4blBqZnR5QVBGSzlRY0J5RFp0TS1OWThxMnlOZ2MyUm1pV3pxWFlsWUxlaGxhQkM4TlljRG1CaXJKWG5iMWJTQUJGNl81ejZ0ajJrSHp4U053bVhiMmxyYXhLb1Zpdjl1M0ExOFF5R21oRU9SRXlyMlVfM3U0S2lZZkFxMmZQcDFaWnQ2MC1veGt4Q0RibDNMTmJWay1mOVBERlY1T1Z5TkFGanlBS0NzSXQ3RWgxOWFQUjZQeW9rRVR4SEppcXVHLTBMcDV3Q3V3UzAyQTdqVUItSTJuREttUjVBSHJhQjA?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -77,10 +126,24 @@
     },
     {
       "date": "2026-12-30",
+      "category": "환율",
+      "title": "[Opening Market] KOSPI Opens Down 1.49% at 5,100 Level As DRAM Price Outlook Weakens - Businesskorea",
+      "source": "Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xNnp3TmVBWjhfTHZraHQyN1hydEQ3MVdUeTdnWVpGbnlXZTZZRG9EanpMLTZkVXl4V2g3N3oyaGtZM1dPV3ZfUUxUR0d5c25yQV9YWkpUSFl1TXp6SW44NHVaYWNnZ0djUGVxLW5CU0dIVEhi?oc=5"
+    },
+    {
+      "date": "2026-12-30",
       "category": "구리",
-      "title": "Op-Ed: A year of thrills and spills leaves LME metals floored - Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYlFjMUcxMllnT3IwUVZxTS1FWlBDbkpBeTc0dWU5T2V1WGNxVWE5V0NrUy05TDNDaFQ2NUpYeHJDZ3pPNFNHUzcxMGo0NnJYcm1fTWdtMVRHMDN1bUx3dUxGWnpjTndMZGJNSnRwb2NtdlJncHUweTBKOGpqNU1QMVkxb1RmZUN6QVJOamVjT0VFUQ?oc=5"
+      "title": "COMMENTARY: A year of thrills and spills leaves LME metals floored - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUERuSjM5dHdhNFdaV2ZlaE03NVZ1M0d5X3NOcG4yRkpFMmxvWk15MmRKeHdFVkFJRmJ2OUN4V0d0OUloVndXWGRKTmE2ZmMwRW10cnhKNy1MbE1jXzIyaFlxVVhCZnVtQUVIdVpFbjdNMldjXzg0ZzYzNnlnd0ZlSmFZTGZlVXFNUnhHV3FhU1RXNjgtVGZQS3k1TV9ObGZKZEY5LXNKWVNIbzhSR3ZoUGFDbkM?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "알루미늄",
+      "title": "Yunnan Smelter Accident Shuts 350,000-Tonne Aluminum Line, But Bearish Fundamentals Cap Price Response - ChemAnalyst",
+      "source": "ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM3JFZ290alhyUTg0NWJuYWVFY25yamRMT1JlVUszN0FvaUREdjZDRERXaUhwUnlxeTBTZzI3VXZMWU1CeXpxdUR2OExaS29jM0NCbm1XRm91N0stckoyX1B6dkVTQXpJbVpubjUxeXZaWVdZcDdkNlAyMVJNbXVvRHBiai1ZNnU2OU5OYkdYUUtaa0ljMjFHMzJMMkZhLVEzTzBrbXFqT2J0dk5OTG85OHE1ckIxMUFtb051RDh4OWYzLVpxRXh5cDZUbURtYkx0UWZCWnc0Zw?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -88,27 +151,6 @@
       "title": "[SMM Nickel Midday Review] On December 30, SHFE nickel tested the bottom at 107,980 yuan before staging a V-shaped recovery, as a strong US dollar and falling costs combined to push LME nickel to a more than one-year low. - Shangh",
       "source": "Shanghai Metals Market",
       "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOUW54SW5CS3d3ZnpmY3hRZG84VW10T3I0VEF6U1VEeE5TMTdBa0xOODhEUDJIdWJram1kWTBVTXV3dG0yUEM3aTNTaTZRS2pnSWViU1BOdDE3RlczdjJ6QlRfd3RoS0RRQV92a3VtUng4VmZTc1FaTUh1RDZFZW1jakpCdGpEMy1BWGRHT2FZUXpJeklUazVvVG5PanJPaUF2N29RLVhLS2dlUU9nWnVPVEdBVnBUS0VtMWhTa3czbEROSlRrM3JkWGhRbndVaGxXLXFNZm5vVk12b2Nqb2hqN04xZkI2NmRYN1J4dHExMDNVWTFxX3ZUbFJaRXo3NE15Q0NweVN2WXRRbnZiUXlqNktWV3RHVWg5UGFUVGFmSnBkUFU0RXo4N0FxNEF4Q2xBLTczUUd6WmtrelY0RWUzMmU5ZmxVTHJUM0d5ZFgwU0dNWVhmbTYzamROSmdVaU9MSmx3ZEpkTkpDM2oyTm92U25DWkFoa0Y4T3VjOXZaeHVWT2R4OTRDalJOT3c0dG1KSmMwTEdCaTA1TVVyR2Nr?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "알루미늄",
-      "title": "Aluminum price carves out fresh lows after Middle East smelter returns - Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VCelU3LUF1LUFKREdWaDhOY3pDRVFMclY3WVc0N3hsWnpfeDVWYUZ2OGVmbjV2bHFRbE1RTnJBRFFkT1Rlc215N2h3cDVhcEQwTW1VekpkbmFlaVhMZFhoajMwSDg3dEVEUC03YkxzZDJJTGFSTzI5N0g2Z2duUjhpdWJOT2lmczl0UmZKUlhzWG5OM3hjSlFBdWM4Yms?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "환율",
-      "title": "[Opening Market] KOSPI Opens Down 1.49% at 5,100 Level As DRAM Price Outlook Weakens - Businesskorea",
-      "source": "Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xNnp3TmVBWjhfTHZraHQyN1hydEQ3MVdUeTdnWVpGbnlXZTZZRG9EanpMLTZkVXl4V2g3N3oyaGtZM1dPV3ZfUUxUR0d5c25yQV9YWkpUSFl1TXp6SW44NHVaYWNnZ0djUGVxLW5CU0dIVEhi?oc=5"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "니켈",
-      "title": "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say - Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHVaeE00WGg3UTNGejNvUk5TdUt4T3dXcldpSGc1STAtUHp5c2NWelVwTHRoMjZ4dFFuSXNmZDNQVDRfcE4yTFYwcUtKWmtqdWU0Q3ViekhaX2p1eXlEV3JlMUNYeG1OeTI5cTFEdDE5SlJIazBUOHBBdUdZV0V5SFkyN0wxcFpScHI4S0d1cjFxMTZXT1VpS1FLNzYwWmlpOGVxNUhZZXdBVzBQUDRwcGhoRQ?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -123,13 +165,6 @@
       "title": "Aluminum Trades Below 2027 Price Forecasts as Fire Cuts Yunnan Output - Crux Investor",
       "source": "Crux Investor",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnl2T2xKeHdoVmZmOTFEZkROdnQxQnBQaHhfOHF4VGtwTWdtOTN6NVQ5NlhxV2Z1WFM0UFNRRGlMNGpsX0o4V2wwTUx3ZXNkTTZycDJXSE5KM014cWtDZ0V5S1ZSc2VXNllNZC0zU1Z2TTBzWkNwb1NyZEhpaE9TcWhrUUtGbHc3TGZ3MzM3YkNJY0U?oc=5"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "알루미늄",
-      "title": "Gold, silver, copper, aluminium, precious metals hit multi-year lows. What’s in store for 2027? - The Economic Times",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1cxRVoxN2RvMjlYSm5hQ3hhOWxmVm1DUFpjZjkxOHhSS2RsZGkxTEJ6V2hOWlVIczBHejN6eVU5Vk90dkJySHpaakxLY1g1TngxYk50VTlQNWdIOVJFbFB2aktZYUEwN0FHZ3lKZ1p0VWs4aUV2VDd6Q0RWNWNoRUdLbHRoRTk3Y2VSNmcySGlrMzZ5aUtubG0tVDJya2Z3c05nR2wwNUtHOW44eGlva0g1ZE9rNkJYUUg1NDVfU2k2RVJkUmFQY2ZQMFZoMTQzZDhPWERsQ1FneFN1TS04bzVtanBDeFoxZF9UM0laZ3VNUWVmOVVMQk55VdIBgAJBVV95cUxNSXBQU3RGSUpacmZ4bXRySDI4dnUySjU0dnRUdUdwRVM0OVFSQVdNS3UwaEI0LW1ITWl2SkNoRi1fbURtMDJNdW1vNG5UR1Rmc1dhUjZrN1QtQkxsUEV1Y1ZnZm9pUXN6VXo3bUJXSFgzNEstbThqd1AxR01XdmxOWWd2NjNRd29hbkkwQmFaWVNYemtOMzNvRTJad1B0WTNHQXBqXzlaWG1meVNiR0ZNSGZveUU5cTVQUENlOU5PR1ZjS3FMbHRWQ3ZUTE16M0prOGFvOWxwb05saWN2QTY5T18teUFBdHY2MDJKWWpLZm9pcm5aYjlNNnlSZVFzR0tV?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -155,9 +190,30 @@
     {
       "date": "2026-12-29",
       "category": "반도체",
+      "title": "Changwon Gi Jun to Acquire LTC for 200 Billion Won - THE ELEC, Korea Electronics Industry Media",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzOUxOa1lwY05Idk5WUEdKb3doUmZzS3ZjanlwV3k3VG5RZ3VYWFB3eksydnRaY0pTVEFLbmNiRGNyTEd6dm1rLWd3M2RqdE9Oa2w2SDd3VWpKQ2VtTVQ1NWJDT3RyMEU?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "반도체",
       "title": "China’s Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnpIbnE1U01iVWNrVTU5UGZfc3JyNGtIQjgwQmI1bi1yWE9ZOGZQSDN1SUxXbDZIU2JVc3ZrZFo1SGl1MTdFSGFqT21XSGVHZEItcHRzcHlsUm1MZTNtZ0ZmVFJoMVJoOE5SYnZ3SEtOdXA3d2QtTmhpcjJrTklwMUNTWHhtREZDd2cxMFMxaVh3bjNsSm1lOV9xcw?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "니켈",
+      "title": "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say - Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHVaeE00WGg3UTNGejNvUk5TdUt4T3dXcldpSGc1STAtUHp5c2NWelVwTHRoMjZ4dFFuSXNmZDNQVDRfcE4yTFYwcUtKWmtqdWU0Q3ViekhaX2p1eXlEV3JlMUNYeG1OeTI5cTFEdDE5SlJIazBUOHBBdUdZV0V5SFkyN0wxcFpScHI4S0d1cjFxMTZXT1VpS1FLNzYwWmlpOGVxNUhZZXdBVzBQUDRwcGhoRQ?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "알루미늄",
+      "title": "Gold, silver, copper, aluminium, precious metals hit multi-year lows. What’s in store for 2027? - The Economic Times",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1cxRVoxN2RvMjlYSm5hQ3hhOWxmVm1DUFpjZjkxOHhSS2RsZGkxTEJ6V2hOWlVIczBHejN6eVU5Vk90dkJySHpaakxLY1g1TngxYk50VTlQNWdIOVJFbFB2aktZYUEwN0FHZ3lKZ1p0VWs4aUV2VDd6Q0RWNWNoRUdLbHRoRTk3Y2VSNmcySGlrMzZ5aUtubG0tVDJya2Z3c05nR2wwNUtHOW44eGlva0g1ZE9rNkJYUUg1NDVfU2k2RVJkUmFQY2ZQMFZoMTQzZDhPWERsQ1FneFN1TS04bzVtanBDeFoxZF9UM0laZ3VNUWVmOVVMQk55VdIBgAJBVV95cUxNSXBQU3RGSUpacmZ4bXRySDI4dnUySjU0dnRUdUdwRVM0OVFSQVdNS3UwaEI0LW1ITWl2SkNoRi1fbURtMDJNdW1vNG5UR1Rmc1dhUjZrN1QtQkxsUEV1Y1ZnZm9pUXN6VXo3bUJXSFgzNEstbThqd1AxR01XdmxOWWd2NjNRd29hbkkwQmFaWVNYemtOMzNvRTJad1B0WTNHQXBqXzlaWG1meVNiR0ZNSGZveUU5cTVQUENlOU5PR1ZjS3FMbHRWQ3ZUTE16M0prOGFvOWxwb05saWN2QTY5T18teUFBdHY2MDJKWWpLZm9pcm5aYjlNNnlSZVFzR0tV?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -165,13 +221,6 @@
       "title": "Copper Price Likely To Rise As A Fresh Outage Trims Supply - Forbes",
       "source": "Forbes",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnpaZEZmOXJaZ3ZhTmMxejhkUjRGcmxlOC0telNSbVBOUUJmTkphdmhCa25hQnNpOFFLOFI2Uk1CcHNrSWNhQWtPSmdVdGQ3NUhSZkFuMTdFeW1vZFhuckRuWjYzZTBpeVhjTURwNFNKMEp5aF8wM1VQVDZfOXJOQzRMX3VyOUtzSG1OTlVFZDRrUUQ0bGJvX1JZdzI0YS1JUFBRTktxOFNGcl9oSkZMdWtn?oc=5"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "반도체",
-      "title": "Changwon Gi Jun to Acquire LTC for 200 Billion Won - THE ELEC, Korea Electronics Industry Media",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzOUxOa1lwY05Idk5WUEdKb3doUmZzS3ZjanlwV3k3VG5RZ3VYWFB3eksydnRaY0pTVEFLbmNiRGNyTEd6dm1rLWd3M2RqdE9Oa2w2SDd3VWpKQ2VtTVQ1NWJDT3RyMEU?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -203,17 +252,17 @@
     },
     {
       "date": "2026-12-28",
-      "category": "구리",
-      "title": "Copper Price Forecast: Supply Tightens Amid US Tariff Uncertainty - FXEmpire",
-      "source": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHoyakdDd0RlYWJ4X3F2ZzdON0cxbG8ybTNkT0F1WFhjOUg5LThHM0NEMmJjNmtFSFJGMGZ6cmNTLWg3SzZSZUZDUzctWUtyMkVfUzdSNURFdHVPbFB3S3k1TVFXelVXYV9adGFTWDZZMmVFdXlfQ0U5a2ZQVW1fdWZqcUpVaTFueUU1eWhSLURUUTBHWVNWMk5pQVotQ05RY19YcVJjRmNxWUhMal91a1VHSzRvdw?oc=5"
-    },
-    {
-      "date": "2026-12-28",
       "category": "환율",
       "title": "Convert Global X DAX Germany xStock to South korean won (DAXX to KRW) - BeInCrypto",
       "source": "BeInCrypto",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHak1xaVFTVExKYXliREE1eDcxQmJjaWo5MmdUN3YxcVRKWkxQcEIzWVFtUjgwajg3Z2FKM1pUTU0yUHJJNU9ETnZxcU5nTTR3MmZEa1MwVFh0anJlMGJXRUhSZHlobG96NUd5WUdleEwxVGpn?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "반도체",
+      "title": "TekSiC raises €978.9K - ArcticStartup - ArcticStartup",
+      "source": "ArcticStartup",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUFU5TDZTYTRHUU1RRWZ5OTFlV2VEbm1INGNieTBtQ0pzOHBwTWRXamRGN3VNLTU0dldHa2pyQkxpcDYzQ1Exb0NTU3FaeWtTXzc4dVdpTjJacmZH0gFcQVVfeXFMTktQVTlMNlNhNEdRTVFFZnk5MWVXZURubUg0Y2J5MG1DSnM4cHBNZFdqZEY3dU0tNTR2V0dranJCTGlwNjNDUTFvQ1NTcVp5a1NfNzh1V2lOMlpyZkc?oc=5"
     },
     {
       "date": "2026-12-28",
@@ -224,17 +273,17 @@
     },
     {
       "date": "2026-12-28",
+      "category": "구리",
+      "title": "Copper Price Forecast: Supply Tightens Amid US Tariff Uncertainty - FXEmpire",
+      "source": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHoyakdDd0RlYWJ4X3F2ZzdON0cxbG8ybTNkT0F1WFhjOUg5LThHM0NEMmJjNmtFSFJGMGZ6cmNTLWg3SzZSZUZDUzctWUtyMkVfUzdSNURFdHVPbFB3S3k1TVFXelVXYV9adGFTWDZZMmVFdXlfQ0U5a2ZQVW1fdWZqcUpVaTFueUU1eWhSLURUUTBHWVNWMk5pQVotQ05RY19YcVJjRmNxWUhMal91a1VHSzRvdw?oc=5"
+    },
+    {
+      "date": "2026-12-28",
       "category": "알루미늄",
       "title": "EGA Restores 75% of Al Taweelah Smelter, Full Output Nears - ChemAnalyst",
       "source": "ChemAnalyst",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUJodDFUUW9PLU5fYS1ETmZ1TWZwNjlsOG41MGV6MWZoYVdOVXJfOGlPalVOdkpFRmJDbDVNbjNuWDVxLUVFYzVoSzZFSmtVVTJidHlGNU44WU5zZEp0NmtOaGFQMV9aRnJ5b3lYVnZSUEY0a3RTWlQ2cjVZa1J6UDVDRnVfMTJRaF9aOXRXanI4MkNSNU9NUGJvM2ZNcXY3V1dKOFBRdUkzTTd2T01nTVpYZmVqZw?oc=5"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "반도체",
-      "title": "TekSiC raises €978.9K - ArcticStartup - ArcticStartup",
-      "source": "ArcticStartup",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUFU5TDZTYTRHUU1RRWZ5OTFlV2VEbm1INGNieTBtQ0pzOHBwTWRXamRGN3VNLTU0dldHa2pyQkxpcDYzQ1Exb0NTU3FaeWtTXzc4dVdpTjJacmZH0gFcQVVfeXFMTktQVTlMNlNhNEdRTVFFZnk5MWVXZURubUg0Y2J5MG1DSnM4cHBNZFdqZEY3dU0tNTR2V0dranJCTGlwNjNDUTFvQ1NTcVp5a1NfNzh1V2lOMlpyZkc?oc=5"
     },
     {
       "date": "2026-12-28",
@@ -280,6 +329,13 @@
     },
     {
       "date": "2026-12-25",
+      "category": "환율",
+      "title": "Convert KRW to USDT — South Korean Won to Tether Converter - CoinCodex",
+      "source": "CoinCodex",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnaVJxbjVwR3QyQzlqNW5YRWVibm9OQnFSZmtSS2EtUXdHWmxCSUw3TEhIRDZzRFF1Y0pSeVZ2YVhxazJVYkVfUUQyWURSeE1heWpV?oc=5"
+    },
+    {
+      "date": "2026-12-25",
       "category": "구리",
       "title": "Copper Prices Fall to One-Year Low, but Miners Keep Spending: Global Copper Gap Requires $332 Billion in Investment by 2050 - BigGo Finance",
       "source": "BigGo Finance",
@@ -291,13 +347,6 @@
       "title": "LME further cuts aluminum backwardation cap in response to squeeze - Mining.com",
       "source": "Mining.com",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFVQOHNqUzlJdWFtOWE1X3g5S0tjWE9lMEZqNEdZOGNDdkxWbGxtYlFpVFR5aWM2U3RVbVdTNTgxa2poek1YczBBX3Y0UjV0UGd1SllvMWduSHBxYld3RUlHaHlkWTZseTFubDF3R1htZFhVd1lLUnVjRVJSRU50LTJPaTJTTFhDTm9FZWVILThldEViNTdfMmRn?oc=5"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "환율",
-      "title": "Convert KRW to USDT — South Korean Won to Tether Converter - CoinCodex",
-      "source": "CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnaVJxbjVwR3QyQzlqNW5YRWVibm9OQnFSZmtSS2EtUXdHWmxCSUw3TEhIRDZzRFF1Y0pSeVZ2YVhxazJVYkVfUUQyWURSeE1heWpV?oc=5"
     },
     {
       "date": "2026-12-25",
@@ -5407,9 +5456,9 @@
     {
       "category": "구리",
       "headlines": [
-        "COMMENTARY: A year of thrills and spills leaves LME metals floored - Reuters",
-        "Op-Ed: A year of thrills and spills leaves LME metals floored - Mining.com",
-        "Copper Price Likely To Rise As A Fresh Outage Trims Supply - Forbes"
+        "Trump hits refined copper imports with 15% tariff - Reuters",
+        "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛",
+        "US copper tariffs deepen global supply divide - ING THINK Economic and financial analysis | ING THINK"
       ]
     },
     {
@@ -5423,17 +5472,17 @@
     {
       "category": "알루미늄",
       "headlines": [
-        "China coal index at eight-year highs on cold snaps but may be near peak - Mining.com",
-        "Yunnan Smelter Accident Shuts 350,000-Tonne Aluminum Line, But Bearish Fundamentals Cap Price Response - ChemAnalyst",
-        "Aluminum price carves out fresh lows after Middle East smelter returns - Mining.com"
+        "Aluminum price carves out fresh lows after Middle East smelter returns - Mining.com",
+        "Aluminum Hits 18-Month Low as Supply Glut Looms, Worst-Performing Base Metal of 2026 - BigGo Finance",
+        "China coal index at eight-year highs on cold snaps but may be near peak - Mining.com"
       ]
     },
     {
       "category": "철강",
       "headlines": [
+        "The Steel Bottleneck: Why U.S. Solar Projects Face a Delivery-Certainty Test - pv magazine USA",
         "Nucor raises HRC spot price to $1,395/st - Yieh Corp.",
-        "AI Boom Expands U.S. Steel Demand as Imports From South Korea Jump 68% - Businesskorea",
-        "Nucor raises its hot-rolled coil price for the 23rd consecutive week - GMK Center"
+        "AI Boom Expands U.S. Steel Demand as Imports From South Korea Jump 68% - Businesskorea"
       ]
     },
     {
@@ -5447,17 +5496,17 @@
     {
       "category": "환율",
       "headlines": [
+        "South Korean Won - Euro (KRW - EUR) Exchange Rate - Business Insider",
         "South Korean Won - Pound Sterling (KRW - GBP) Exchange Rate - Business Insider",
-        "Adrian Lee & Partners’ Global Macro UCITS - The Hedge Fund Journal",
-        "[Opening Market] KOSPI Opens Down 1.49% at 5,100 Level As DRAM Price Outlook Weakens - Businesskorea"
+        "Adrian Lee & Partners’ Global Macro UCITS - The Hedge Fund Journal"
       ]
     },
     {
       "category": "반도체",
       "headlines": [
         "Changwon Gijeon buys Korea's LTC for $150M to build chip supply chain - Dealroom",
-        "China’s Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St.",
-        "Changwon Gi Jun to Acquire LTC for 200 Billion Won - THE ELEC, Korea Electronics Industry Media"
+        "Changwon Gi Jun to Acquire LTC for 200 Billion Won - THE ELEC, Korea Electronics Industry Media",
+        "China’s Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St."
       ]
     }
   ],
