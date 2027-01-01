@@ -1,23 +1,30 @@
 {
-  "updatedAt": "2027-01-01T00:55+09:00",
+  "updatedAt": "2027-01-01T12:21+09:00",
   "timezone": "Asia/Seoul",
   "source": "Google News RSS",
   "status": "ok",
   "errors": [],
   "items": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "category": "구리",
       "title": "Trump hits refined copper imports with 15% tariff - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
     },
     {
-      "date": "2026-12-31",
-      "category": "구리",
-      "title": "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛",
-      "source": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkt5MWp0VFF1MDNnVnRTdS1YSDg0ZU56aVh0cDJEOFZSSG5QY0o4cFJ4VTJPUTVaZWh0TGxJNHJkbnh0V2ZxY3ZTdVd6aFJzV2tHeDRCUWNmaGFJelBDMnVKSkltV0xKSGhiZEpfTGpjYWxXTUFpTTd6dzluaU5MSHNldWRySFl4UFNtQVlkWXh1M0RDS1pnZDVLNjZiQ2dDcEhJ?oc=5"
+      "date": "2027-01-01",
+      "category": "니켈",
+      "title": "Why China Believes the Era of Abundant, Cheap Nickel is Coming to an End - Crux Investor",
+      "source": "Crux Investor",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVkRuamdacjZoVnUxemVIaGVfZHhRb2E5RTRQc19VVjVMdVRiUTdtZHFQVkNBVHJLUG14MFpqYlBITkpuNU55dHdPWnFLdkZNMGc1cFBYYWFIblRZYUVteVJhVkoycldPR2JUYU5KS0FXSWliaTEtdVRrVkRJd3BtQUphTUU5WV9EdktPdkxzbG8xdmx6N3lqMlVuaVEwVlNpZE1YVmhwQ1VKdw?oc=5"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "환율",
+      "title": "Dollar Posts Biggest Gain Since 2015 as Won Rises 8.5% on Semiconductor Boom - 조선일보",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclFMVzZLa3NSaGY2ZlExSFlJbktxNFJia1BnYkI5S2pDemxjT0RGZ2JPVmN0UFlKYTlGcWVxV1RPajZqMkZMTDJyTEdpcVg1UWNYN1BFT1ZGZWFEZ3hnNktNbXFoaUd4MTYwUDdRSkZfX1hHaEhWRHNNWVgtQzB1Tm5YT0JJS3RWbTFIb2Jn?oc=5"
     },
     {
       "date": "2026-12-31",
@@ -25,6 +32,13 @@
       "title": "US copper tariffs deepen global supply divide - ING THINK Economic and financial analysis | ING THINK",
       "source": "ING THINK Economic and financial analysis | ING THINK",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdjFqT01Ga0stQXd6a24taWtVd09pLUhMRk1vWjk2WlpmV1BkaVREZVJzdG5GZ0xCZmlZcWZXZmZ4SllQNFVEM1dIVG1GamNqWUpvdjh6bUxhOXIwZm5nR050S1NBUnZuSTNMNEJ1SjBncXBlMWF2Z2FUNVBRUnhpR3c2NA?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "구리",
+      "title": "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛",
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkt5MWp0VFF1MDNnVnRTdS1YSDg0ZU56aVh0cDJEOFZSSG5QY0o4cFJ4VTJPUTVaZWh0TGxJNHJkbnh0V2ZxY3ZTdVd6aFJzV2tHeDRCUWNmaGFJelBDMnVKSkltV0xKSGhiZEpfTGpjYWxXTUFpTTd6dzluaU5MSHNldWRySFl4UFNtQVlkWXh1M0RDS1pnZDVLNjZiQ2dDcEhJ?oc=5"
     },
     {
       "date": "2026-12-31",
@@ -36,8 +50,8 @@
     {
       "date": "2026-12-31",
       "category": "니켈",
-      "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com",
-      "source": "Bloomberg.com",
+      "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg",
+      "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5"
     },
     {
@@ -56,17 +70,24 @@
     },
     {
       "date": "2026-12-31",
-      "category": "철강",
-      "title": "The Steel Bottleneck: Why U.S. Solar Projects Face a Delivery-Certainty Test - pv magazine USA",
-      "source": "pv magazine USA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmJjVkRPRzY0N0RoMFJHamREN1BDankxLWNYYjJmUmZ5V3RVYzZIVFNobGZlU3ZmSWllZWJOeUlZZjlHTms3UWVRc3Q3Mzd2YmVFaTFqbm1sT1VzRTFGM2w5YkNqb0FaNVdpX2s4ampGOWZISXNiQXVJeWc4c1hyYURiRFFYV1dlRGgtSUE1U3psSlFES0pobUJwTmIzaWFONHdZeURhYWJsY1pPeW9mX2MyY0E?oc=5"
-    },
-    {
-      "date": "2026-12-31",
       "category": "환율",
       "title": "South Korean Won - Euro (KRW - EUR) Exchange Rate - Business Insider",
       "source": "Business Insider",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HaVZ4U2pVLW9SVS1SbnkwQXgyVl9wbENYR25NNDhxWUJqQjhydGNhbzg4S3lqYkZtY1JxUmp2OU14Mmdxak5aLWF3UHQzWHMtcnliaFhUMkk3Zkc0OXZELW9lQVhNUEs3ZVE?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "니켈",
+      "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "철강",
+      "title": "The Steel Bottleneck: Why U.S. Solar Projects Face a Delivery-Certainty Test - pv magazine USA",
+      "source": "pv magazine USA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmJjVkRPRzY0N0RoMFJHamREN1BDankxLWNYYjJmUmZ5V3RVYzZIVFNobGZlU3ZmSWllZWJOeUlZZjlHTms3UWVRc3Q3Mzd2YmVFaTFqbm1sT1VzRTFGM2w5YkNqb0FaNVdpX2s4ampGOWZISXNiQXVJeWc4c1hyYURiRFFYV1dlRGgtSUE1U3psSlFES0pobUJwTmIzaWFONHdZeURhYWJsY1pPeW9mX2MyY0E?oc=5"
     },
     {
       "date": "2026-12-31",
@@ -91,13 +112,6 @@
     },
     {
       "date": "2026-12-30",
-      "category": "니켈",
-      "title": "A 60% Mining Levy Has Rattled the World's Nickel Superpower - Streetwise Reports",
-      "source": "Streetwise Reports",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2VZUmIyU21PNkpiS21DVjVXaEdBVXZvRWkxajh3aTJvLTBsWTNBZFVnNU52Q0M0V1l2STJnMk9FaVp3OVo2MHNjcHNFZnFEOFllMjZkTmRldzI3d19xcGMzR2tnQ1hRWjV1UWhqaTl0WUl2dnQ2RlVraXdGWndHNWc0M0FjTUI5VVpvT0k5Zk05c0JyMk1uOURzT1cxZk8yWTJ5NTNkUkQ5YkRuUUtvTDhaM1d5dw?oc=5"
-    },
-    {
-      "date": "2026-12-30",
       "category": "알루미늄",
       "title": "Geopolitical premium peaked; supply recovery and macro pressure lowered aluminum prices. - Shanghai Metals Market",
       "source": "Shanghai Metals Market",
@@ -108,7 +122,7 @@
       "category": "철강",
       "title": "Nucor raises HRC spot price to $1,395/st - Yieh Corp.",
       "source": "Yieh Corp.",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XWENLWWI5dWRxV1YzZ3lCLXhlSDNxTnk0N013Z01wSDRKb1BoczZIajE0NGNhM0dSVktGN1F3MHFTY19HdFl1VzRuRGVvb3hWZV9ZOTFPYVd2SXJQTHF0dFZWSVFpdkM2Q1BZc3JGZFBOQ3l2QWU0Qw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBUFhIQ1VpSFFiM2llSlgzeTRySTV3M0ZpMm5KNjJhaExrUnJyNXo4OWt0TjBRYlRYSUJ5elh6UWxyaFZZclZHQ2hoRHZzQ0Zsa1FZU2UxSmd6cEZIRHQ5N0FDS0JRRW5FVUU0TTVsTGZSaFVfVFctb3dkVUhMUQ?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -123,6 +137,13 @@
       "title": "Adrian Lee & Partners’ Global Macro UCITS - The Hedge Fund Journal",
       "source": "The Hedge Fund Journal",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0JwQl9vQjZqYnkxQndJc1JOSk1XQUhmWmlLNFRvUEZzU01XWjBvODFhQWs0bWNVZ1VVeDlPYzBWaU1kaXVmdm9vMExWa0NTbDFMMUhDdnRKMUtNNHN6eER3WTVGRnZxdm9UQ1dxX2JMOFRTQl84SEV1bm9BdUp6UnNVRU1hRlU?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "니켈",
+      "title": "A 60% Mining Levy Has Rattled the World's Nickel Superpower - Streetwise Reports",
+      "source": "Streetwise Reports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2VZUmIyU21PNkpiS21DVjVXaEdBVXZvRWkxajh3aTJvLTBsWTNBZFVnNU52Q0M0V1l2STJnMk9FaVp3OVo2MHNjcHNFZnFEOFllMjZkTmRldzI3d19xcGMzR2tnQ1hRWjV1UWhqaTl0WUl2dnQ2RlVraXdGWndHNWc0M0FjTUI5VVpvT0k5Zk05c0JyMk1uOURzT1cxZk8yWTJ5NTNkUkQ5YkRuUUtvTDhaM1d5dw?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -165,6 +186,13 @@
       "title": "Aluminum Trades Below 2027 Price Forecasts as Fire Cuts Yunnan Output - Crux Investor",
       "source": "Crux Investor",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnl2T2xKeHdoVmZmOTFEZkROdnQxQnBQaHhfOHF4VGtwTWdtOTN6NVQ5NlhxV2Z1WFM0UFNRRGlMNGpsX0o4V2wwTUx3ZXNkTTZycDJXSE5KM014cWtDZ0V5S1ZSc2VXNllNZC0zU1Z2TTBzWkNwb1NyZEhpaE9TcWhrUUtGbHc3TGZ3MzM3YkNJY0U?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "철강",
+      "title": "Platts TSI US Hot Rolled Coil EXW Indiana (USD/ST) Price Assessment - S&P Global",
+      "source": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWNSWTZvVEMwVWg1MnJNUHZ5UGUxTjg2QmFKZV9DVTZLTDVYb3VURlhtdDYwSTRtYmM4akw1LThXOEpVT3ZQNlZxcGdlS1V4ZkRmejRTVDBYc3VaQ3FwLUtVdHNuSlIxZVJxNkY3MEl4OVpKdEhIaFRiS2wzUkRNUnBsZDhGblBEN1VtVWhMUnBPcVIwNS1wd250UTNnbGQzRXo1YzdnZVdUeFpNQXgtRFpUVzU3Z2NuV0tjd0VjUmxqem9fTDhmcS1n?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -260,16 +288,16 @@
     {
       "date": "2026-12-28",
       "category": "반도체",
-      "title": "TekSiC raises €978.9K - ArcticStartup - ArcticStartup",
-      "source": "ArcticStartup",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUFU5TDZTYTRHUU1RRWZ5OTFlV2VEbm1INGNieTBtQ0pzOHBwTWRXamRGN3VNLTU0dldHa2pyQkxpcDYzQ1Exb0NTU3FaeWtTXzc4dVdpTjJacmZH0gFcQVVfeXFMTktQVTlMNlNhNEdRTVFFZnk5MWVXZURubUg0Y2J5MG1DSnM4cHBNZFdqZEY3dU0tNTR2V0dranJCTGlwNjNDUTFvQ1NTcVp5a1NfNzh1V2lOMlpyZkc?oc=5"
+      "title": "Dell vs. Applied Materials: Dell's Revenue Is Soaring 72%, but Is Applied Materials the Smarter AI Stock to Buy for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdzV2aGZNeFMxYzl0dkVTc0RyWGYzamx2LTFGYlpYWmNMbDBOVzFlNTM1QnIyR3ZId3pFbW5IYkZ1Ni1EcXpVS19lSno0SkhpZEZlLWk4M3BxX185WkVXV29saFNWZzk3N0wwLVJDbV9xZm5NMllTbENzWnlWVThwd2lqVFdsUFYyRWlSYURRMU53WTQzakI4OHRmNmhBY3ZQeWpsd3FIbHlKeUlJUmQ5eTdsaFJlRDNOQ0FnMkpn?oc=5"
     },
     {
       "date": "2026-12-28",
       "category": "반도체",
-      "title": "Dell vs. Applied Materials: Dell's Revenue Is Soaring 72%, but Is Applied Materials the Smarter AI Stock to Buy for 2027? - Nasdaq",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdzV2aGZNeFMxYzl0dkVTc0RyWGYzamx2LTFGYlpYWmNMbDBOVzFlNTM1QnIyR3ZId3pFbW5IYkZ1Ni1EcXpVS19lSno0SkhpZEZlLWk4M3BxX185WkVXV29saFNWZzk3N0wwLVJDbV9xZm5NMllTbENzWnlWVThwd2lqVFdsUFYyRWlSYURRMU53WTQzakI4OHRmNmhBY3ZQeWpsd3FIbHlKeUlJUmQ5eTdsaFJlRDNOQ0FnMkpn?oc=5"
+      "title": "TekSiC raises €978.9K - ArcticStartup - ArcticStartup",
+      "source": "ArcticStartup",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUFU5TDZTYTRHUU1RRWZ5OTFlV2VEbm1INGNieTBtQ0pzOHBwTWRXamRGN3VNLTU0dldHa2pyQkxpcDYzQ1Exb0NTU3FaeWtTXzc4dVdpTjJacmZH0gFcQVVfeXFMTktQVTlMNlNhNEdRTVFFZnk5MWVXZURubUg0Y2J5MG1DSnM4cHBNZFdqZEY3dU0tNTR2V0dranJCTGlwNjNDUTFvQ1NTcVp5a1NfNzh1V2lOMlpyZkc?oc=5"
     },
     {
       "date": "2026-12-28",
@@ -323,9 +351,9 @@
     {
       "date": "2026-12-25",
       "category": "구리",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide - CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3WWJDZmtCVHVrM1hscjAzRDRQYlotMkhOdUlIZ3c4MGtNdTJCZzljZzZzbmdsUEgyNUJkamd1YlRmdlpzRVJFMzlRaUZ0bFpRYWtYTmhzV25GaHh0WlRiTmpOQm9NcV83QUdtREpPX1VTQdIBd0FVX3lxTE1RZDQ2N2Z4TllNRUQwa0dQZUswUmx3MjJOSjctQzZrUWRMT2wxelYtRkNxbEdvOHJPNUFscTBubmt3QTE1NUJoLVg3T3lZSFoxdzdqX1JRZlM0ZXNfcEFSRXZ1dXVoSkJ6ZmFJQmFvdFJHc2g4OWhv?oc=5"
+      "title": "Copper Prices Fall to One-Year Low, but Miners Keep Spending: Global Copper Gap Requires $332 Billion in Investment by 2050 - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMHNOckVrV0xfaWpON3FnVXhseTJfRDNHRVNPT0FsenQtZkVtNGYwcjFaZUpuQkNkRzllTFdCYkh0cGJ6TEhGSnpVaXVuMUpPdG52UjZ2MkQtNlQwM0NMRjYtM1dpR01iQ0F4bjR6MzVNMm1VM3c?oc=5"
     },
     {
       "date": "2026-12-25",
@@ -337,9 +365,9 @@
     {
       "date": "2026-12-25",
       "category": "구리",
-      "title": "Copper Prices Fall to One-Year Low, but Miners Keep Spending: Global Copper Gap Requires $332 Billion in Investment by 2050 - BigGo Finance",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMHNOckVrV0xfaWpON3FnVXhseTJfRDNHRVNPT0FsenQtZkVtNGYwcjFaZUpuQkNkRzllTFdCYkh0cGJ6TEhGSnpVaXVuMUpPdG52UjZ2MkQtNlQwM0NMRjYtM1dpR01iQ0F4bjR6MzVNMm1VM3c?oc=5"
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3WWJDZmtCVHVrM1hscjAzRDRQYlotMkhOdUlIZ3c4MGtNdTJCZzljZzZzbmdsUEgyNUJkamd1YlRmdlpzRVJFMzlRaUZ0bFpRYWtYTmhzV25GaHh0WlRiTmpOQm9NcV83QUdtREpPX1VTQdIBd0FVX3lxTE1RZDQ2N2Z4TllNRUQwa0dQZUswUmx3MjJOSjctQzZrUWRMT2wxelYtRkNxbEdvOHJPNUFscTBubmt3QTE1NUJoLVg3T3lZSFoxdzdqX1JRZlM0ZXNfcEFSRXZ1dXVoSkJ6ZmFJQmFvdFJHc2g4OWhv?oc=5"
     },
     {
       "date": "2026-12-25",
@@ -5457,16 +5485,16 @@
       "category": "구리",
       "headlines": [
         "Trump hits refined copper imports with 15% tariff - Reuters",
-        "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛",
-        "US copper tariffs deepen global supply divide - ING THINK Economic and financial analysis | ING THINK"
+        "US copper tariffs deepen global supply divide - ING THINK Economic and financial analysis | ING THINK",
+        "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛"
       ]
     },
     {
       "category": "니켈",
       "headlines": [
+        "Why China Believes the Era of Abundant, Cheap Nickel is Coming to an End - Crux Investor",
         "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs - Financial Times",
-        "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com",
-        "A 60% Mining Levy Has Rattled the World's Nickel Superpower - Streetwise Reports"
+        "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg"
       ]
     },
     {
@@ -5496,9 +5524,9 @@
     {
       "category": "환율",
       "headlines": [
+        "Dollar Posts Biggest Gain Since 2015 as Won Rises 8.5% on Semiconductor Boom - 조선일보",
         "South Korean Won - Euro (KRW - EUR) Exchange Rate - Business Insider",
-        "South Korean Won - Pound Sterling (KRW - GBP) Exchange Rate - Business Insider",
-        "Adrian Lee & Partners’ Global Macro UCITS - The Hedge Fund Journal"
+        "South Korean Won - Pound Sterling (KRW - GBP) Exchange Rate - Business Insider"
       ]
     },
     {
